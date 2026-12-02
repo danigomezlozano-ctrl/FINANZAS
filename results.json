@@ -1,5 +1,5 @@
 {
-  "generated_at": "01/12/2026 13:37 UTC",
+  "generated_at": "02/12/2026 14:45 UTC",
   "version": "9.0-trading",
   "is_weekly": false,
   "live_mode": false,
@@ -12,31 +12,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 152.55,
-        "momentum_1m": -25.45,
-        "momentum_3m": -29.84,
-        "rsi": 39.24,
-        "macd_histogram": 0.5579,
-        "sma20": 166.7145,
-        "sma50": 200.883,
-        "sma200": 202.5044,
-        "bollinger_low": 124.8984,
-        "bollinger_high": 208.5306,
-        "atr": 8.6671,
-        "volatility": 61.45,
-        "sharpe": -0.369,
+        "price": 150.66,
+        "momentum_1m": -27.11,
+        "momentum_3m": -34.05,
+        "rsi": 40.13,
+        "macd_histogram": 1.5295,
+        "sma20": 161.6435,
+        "sma50": 197.9046,
+        "sma200": 202.2021,
+        "bollinger_low": 128.2313,
+        "bollinger_high": 195.0557,
+        "atr": 8.3464,
+        "volatility": 61.54,
+        "sharpe": -0.442,
         "max_drawdown_6m": 47.53,
-        "var_95_daily": 5.22,
+        "var_95_daily": 5.219,
         "technical_score": 48,
         "fundamental_score": 58,
         "composite_score": 54,
         "levels": {
-          "entry": 152.55,
-          "stop": 135.2158,
-          "target": 187.2184,
+          "entry": 150.66,
+          "stop": 133.9672,
+          "target": 184.0456,
           "rr": 2.0,
-          "stop_pct": 11.36,
-          "target_pct": 22.73
+          "stop_pct": 11.08,
+          "target_pct": 22.16
         },
         "kelly": null
       },
@@ -105,7 +105,7 @@
         "module": "trading",
         "asset": "NVIDIA",
         "ticker": "NVDA",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -170,31 +170,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 427.78,
-        "momentum_1m": -15.26,
-        "momentum_3m": -6.93,
-        "rsi": 39.62,
-        "macd_histogram": -7.6191,
-        "sma20": 478.275,
-        "sma50": 543.2988,
-        "sma200": 435.1239,
-        "bollinger_low": 374.1279,
-        "bollinger_high": 582.4221,
-        "atr": 27.81,
-        "volatility": 83.36,
-        "sharpe": 0.851,
+        "price": 459.12,
+        "momentum_1m": -5.12,
+        "momentum_3m": 0.65,
+        "rsi": 37.84,
+        "macd_histogram": -1.4364,
+        "sma20": 476.879,
+        "sma50": 536.9694,
+        "sma200": 437.686,
+        "bollinger_low": 372.3506,
+        "bollinger_high": 581.4074,
+        "atr": 27.5371,
+        "volatility": 83.84,
+        "sharpe": 0.954,
         "max_drawdown_6m": 37.73,
-        "var_95_daily": 7.247,
-        "technical_score": 28,
+        "var_95_daily": 7.27,
+        "technical_score": 47,
         "fundamental_score": 58,
-        "composite_score": 46,
+        "composite_score": 54,
         "levels": {
-          "entry": 427.78,
-          "stop": 372.16,
-          "target": 539.02,
+          "entry": 459.12,
+          "stop": 404.0458,
+          "target": 569.2684,
           "rr": 2.0,
-          "stop_pct": 13.0,
-          "target_pct": 26.0
+          "stop_pct": 12.0,
+          "target_pct": 23.99
         },
         "kelly": null
       },
@@ -205,7 +205,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+          "summary": "Sin señal: sin ruptura (precio 459.12 bajo trigger 594.0)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -234,7 +234,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -245,10 +245,8 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "AMD: divergencia tech/fund (28 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "reputation": {
           "wr": null,
@@ -265,7 +263,7 @@
         "module": "trading",
         "asset": "AMD",
         "ticker": "AMD",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -291,7 +289,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -302,16 +300,14 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "AMD: divergencia tech/fund (28 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 28,
+          "tech": 47,
           "fund": 58,
-          "composite": 46
+          "composite": 54
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -332,31 +328,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 690.46,
-        "momentum_1m": -21.96,
-        "momentum_3m": -26.03,
-        "rsi": 46.56,
-        "macd_histogram": 0.517,
-        "sma20": 718.7215,
-        "sma50": 882.3574,
-        "sma200": 779.0447,
-        "bollinger_low": 569.8224,
-        "bollinger_high": 867.6206,
-        "atr": 44.2764,
-        "volatility": 96.17,
-        "sharpe": 1.192,
+        "price": 726.16,
+        "momentum_1m": -15.08,
+        "momentum_3m": -24.21,
+        "rsi": 42.56,
+        "macd_histogram": 11.1023,
+        "sma20": 707.174,
+        "sma50": 868.7098,
+        "sma200": 782.2762,
+        "bollinger_low": 584.8527,
+        "bollinger_high": 829.4953,
+        "atr": 40.87,
+        "volatility": 95.9,
+        "sharpe": 1.234,
         "max_drawdown_6m": 51.01,
-        "var_95_daily": 8.329,
-        "technical_score": 40,
+        "var_95_daily": 8.332,
+        "technical_score": 48,
         "fundamental_score": 58,
-        "composite_score": 51,
+        "composite_score": 54,
         "levels": {
-          "entry": 690.46,
-          "stop": 601.9072,
-          "target": 867.5656,
+          "entry": 726.16,
+          "stop": 644.42,
+          "target": 889.64,
           "rr": 2.0,
-          "stop_pct": 12.83,
-          "target_pct": 25.65
+          "stop_pct": 11.26,
+          "target_pct": 22.51
         },
         "kelly": null
       },
@@ -425,7 +421,165 @@
         "module": "trading",
         "asset": "Micron",
         "ticker": "MU",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
+        "audit": {
+          "passed": true,
+          "checks": [
+            {
+              "check": "datos_frescos",
+              "ok": true
+            },
+            {
+              "check": "historial_200d",
+              "ok": true
+            },
+            {
+              "check": "rsi_calculado",
+              "ok": true
+            },
+            {
+              "check": "atr_calculado",
+              "ok": true
+            },
+            {
+              "check": "volatilidad_operable",
+              "ok": true
+            },
+            {
+              "check": "scores_consistentes",
+              "ok": true
+            },
+            {
+              "check": "precio_valido",
+              "ok": true
+            },
+            {
+              "check": "niveles_calculados",
+              "ok": true
+            }
+          ],
+          "warnings": [],
+          "score": 100
+        },
+        "claude_calls": 0,
+        "scores": {
+          "tech": 48,
+          "fund": 58,
+          "composite": 54
+        },
+        "signal": "ESPERAR",
+        "audit_passed": true,
+        "autodidacta": {
+          "wr": null,
+          "consecutive_losses": 0,
+          "effective_threshold": 65,
+          "silenced": false
+        },
+        "status": "complete"
+      }
+    },
+    {
+      "meta": {
+        "id": "AVGO",
+        "name": "Broadcom",
+        "type": "tech",
+        "unit": "USD"
+      },
+      "quant": {
+        "price": 338.135,
+        "momentum_1m": 1.81,
+        "momentum_3m": -5.33,
+        "rsi": 48.11,
+        "macd_histogram": 1.5518,
+        "sma20": 326.5492,
+        "sma50": 338.2419,
+        "sma200": 367.2336,
+        "bollinger_low": 284.0962,
+        "bollinger_high": 369.0023,
+        "atr": 13.3532,
+        "volatility": 52.87,
+        "sharpe": -0.315,
+        "max_drawdown_6m": 31.85,
+        "var_95_daily": 5.769,
+        "technical_score": 40,
+        "fundamental_score": 58,
+        "composite_score": 51,
+        "levels": {
+          "entry": 338.135,
+          "stop": 311.4286,
+          "target": 391.5478,
+          "rr": 2.0,
+          "stop_pct": 7.9,
+          "target_pct": 15.8
+        },
+        "kelly": null
+      },
+      "analysis": {
+        "thesis": "",
+        "premortem": "",
+        "calibration": {
+          "signal": "ESPERAR",
+          "prob": 50,
+          "prob_interval": 15,
+          "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+          "conviction": "baja",
+          "source": "trend_joined_long"
+        },
+        "audit": {
+          "passed": true,
+          "checks": [
+            {
+              "check": "datos_frescos",
+              "ok": true
+            },
+            {
+              "check": "historial_200d",
+              "ok": true
+            },
+            {
+              "check": "rsi_calculado",
+              "ok": true
+            },
+            {
+              "check": "atr_calculado",
+              "ok": true
+            },
+            {
+              "check": "volatilidad_operable",
+              "ok": true
+            },
+            {
+              "check": "scores_consistentes",
+              "ok": true
+            },
+            {
+              "check": "precio_valido",
+              "ok": true
+            },
+            {
+              "check": "niveles_calculados",
+              "ok": true
+            }
+          ],
+          "warnings": [],
+          "score": 100
+        },
+        "reputation": {
+          "wr": null,
+          "consecutive_losses": 0,
+          "total_closed": 0,
+          "silenced": false,
+          "silence_reason": null,
+          "threshold_adj": 0,
+          "used_for_decision": false
+        },
+        "effective_threshold": 65
+      },
+      "log": {
+        "module": "trading",
+        "asset": "Broadcom",
+        "ticker": "AVGO",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -484,37 +638,37 @@
     },
     {
       "meta": {
-        "id": "AVGO",
-        "name": "Broadcom",
+        "id": "QCOM",
+        "name": "Qualcomm",
         "type": "tech",
         "unit": "USD"
       },
       "quant": {
-        "price": 324.3,
-        "momentum_1m": -0.55,
-        "momentum_3m": -12.28,
-        "rsi": 51.26,
-        "macd_histogram": -1.4829,
-        "sma20": 325.2675,
-        "sma50": 339.186,
-        "sma200": 367.1222,
-        "bollinger_low": 283.6957,
-        "bollinger_high": 366.8393,
-        "atr": 13.6714,
-        "volatility": 55.56,
-        "sharpe": -0.508,
-        "max_drawdown_6m": 39.46,
-        "var_95_daily": 5.759,
-        "technical_score": 20,
+        "price": 167.72,
+        "momentum_1m": 2.0,
+        "momentum_3m": -0.5,
+        "rsi": 44.01,
+        "macd_histogram": 0.9022,
+        "sma20": 168.0435,
+        "sma50": 174.8236,
+        "sma200": 171.5926,
+        "bollinger_low": 153.7597,
+        "bollinger_high": 182.3273,
+        "atr": 5.2779,
+        "volatility": 58.71,
+        "sharpe": -0.095,
+        "max_drawdown_6m": 39.15,
+        "var_95_daily": 5.039,
+        "technical_score": 53,
         "fundamental_score": 58,
-        "composite_score": 43,
+        "composite_score": 56,
         "levels": {
-          "entry": 324.3,
-          "stop": 296.9572,
-          "target": 378.9856,
+          "entry": 167.72,
+          "stop": 157.1642,
+          "target": 188.8316,
           "rr": 2.0,
-          "stop_pct": 8.43,
-          "target_pct": 16.86
+          "stop_pct": 6.29,
+          "target_pct": 12.59
         },
         "kelly": null
       },
@@ -526,168 +680,6 @@
           "prob": 50,
           "prob_interval": 15,
           "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
-          "conviction": "baja",
-          "source": "trend_joined_long"
-        },
-        "audit": {
-          "passed": true,
-          "checks": [
-            {
-              "check": "datos_frescos",
-              "ok": true
-            },
-            {
-              "check": "historial_200d",
-              "ok": true
-            },
-            {
-              "check": "rsi_calculado",
-              "ok": true
-            },
-            {
-              "check": "atr_calculado",
-              "ok": true
-            },
-            {
-              "check": "volatilidad_operable",
-              "ok": true
-            },
-            {
-              "check": "scores_consistentes",
-              "ok": false
-            },
-            {
-              "check": "precio_valido",
-              "ok": true
-            },
-            {
-              "check": "niveles_calculados",
-              "ok": true
-            }
-          ],
-          "warnings": [
-            "Broadcom: divergencia tech/fund (20 vs 58)"
-          ],
-          "score": 88
-        },
-        "reputation": {
-          "wr": null,
-          "consecutive_losses": 0,
-          "total_closed": 0,
-          "silenced": false,
-          "silence_reason": null,
-          "threshold_adj": 0,
-          "used_for_decision": false
-        },
-        "effective_threshold": 65
-      },
-      "log": {
-        "module": "trading",
-        "asset": "Broadcom",
-        "ticker": "AVGO",
-        "timestamp": "01/12/2026 13:37 UTC",
-        "audit": {
-          "passed": true,
-          "checks": [
-            {
-              "check": "datos_frescos",
-              "ok": true
-            },
-            {
-              "check": "historial_200d",
-              "ok": true
-            },
-            {
-              "check": "rsi_calculado",
-              "ok": true
-            },
-            {
-              "check": "atr_calculado",
-              "ok": true
-            },
-            {
-              "check": "volatilidad_operable",
-              "ok": true
-            },
-            {
-              "check": "scores_consistentes",
-              "ok": false
-            },
-            {
-              "check": "precio_valido",
-              "ok": true
-            },
-            {
-              "check": "niveles_calculados",
-              "ok": true
-            }
-          ],
-          "warnings": [
-            "Broadcom: divergencia tech/fund (20 vs 58)"
-          ],
-          "score": 88
-        },
-        "claude_calls": 0,
-        "scores": {
-          "tech": 20,
-          "fund": 58,
-          "composite": 43
-        },
-        "signal": "ESPERAR",
-        "audit_passed": true,
-        "autodidacta": {
-          "wr": null,
-          "consecutive_losses": 0,
-          "effective_threshold": 65,
-          "silenced": false
-        },
-        "status": "complete"
-      }
-    },
-    {
-      "meta": {
-        "id": "QCOM",
-        "name": "Qualcomm",
-        "type": "tech",
-        "unit": "USD"
-      },
-      "quant": {
-        "price": 170.73,
-        "momentum_1m": 3.6,
-        "momentum_3m": 2.47,
-        "rsi": 49.51,
-        "macd_histogram": 1.0963,
-        "sma20": 167.4495,
-        "sma50": 175.9058,
-        "sma200": 171.3173,
-        "bollinger_low": 152.9132,
-        "bollinger_high": 181.9858,
-        "atr": 5.4271,
-        "volatility": 59.08,
-        "sharpe": -0.036,
-        "max_drawdown_6m": 40.96,
-        "var_95_daily": 5.051,
-        "technical_score": 45,
-        "fundamental_score": 58,
-        "composite_score": 53,
-        "levels": {
-          "entry": 170.73,
-          "stop": 159.8758,
-          "target": 192.4384,
-          "rr": 2.0,
-          "stop_pct": 6.36,
-          "target_pct": 12.72
-        },
-        "kelly": null
-      },
-      "analysis": {
-        "thesis": "",
-        "premortem": "",
-        "calibration": {
-          "signal": "ESPERAR",
-          "prob": 50,
-          "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 170.73 bajo trigger 185.59)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -745,7 +737,7 @@
         "module": "trading",
         "asset": "Qualcomm",
         "ticker": "QCOM",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -787,9 +779,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 45,
+          "tech": 53,
           "fund": 58,
-          "composite": 53
+          "composite": 56
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -810,31 +802,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 59.2,
-        "momentum_1m": -9.98,
-        "momentum_3m": -33.46,
-        "rsi": 49.77,
-        "macd_histogram": 1.7158,
-        "sma20": 57.301,
-        "sma50": 85.6792,
-        "sma200": 87.7679,
-        "bollinger_low": 51.232,
-        "bollinger_high": 63.37,
-        "atr": 2.6593,
-        "volatility": 93.71,
-        "sharpe": 0.393,
+        "price": 59.81,
+        "momentum_1m": -1.22,
+        "momentum_3m": -34.76,
+        "rsi": 46.43,
+        "macd_histogram": 2.1497,
+        "sma20": 57.3925,
+        "sma50": 83.2134,
+        "sma200": 87.9148,
+        "bollinger_low": 51.0538,
+        "bollinger_high": 63.7312,
+        "atr": 2.6921,
+        "volatility": 94.01,
+        "sharpe": 0.325,
         "max_drawdown_6m": 63.62,
-        "var_95_daily": 8.046,
+        "var_95_daily": 8.049,
         "technical_score": 40,
         "fundamental_score": 58,
         "composite_score": 51,
         "levels": {
-          "entry": 59.2,
-          "stop": 53.8814,
-          "target": 69.8372,
+          "entry": 59.81,
+          "stop": 54.4258,
+          "target": 70.5784,
           "rr": 2.0,
-          "stop_pct": 8.98,
-          "target_pct": 17.97
+          "stop_pct": 9.0,
+          "target_pct": 18.0
         },
         "kelly": null
       },
@@ -903,7 +895,7 @@
         "module": "trading",
         "asset": "Intel",
         "ticker": "INTC",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -968,31 +960,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 487.2,
-        "momentum_1m": -6.65,
-        "momentum_3m": -2.76,
-        "rsi": 20.0,
-        "macd_histogram": -3.452,
-        "sma20": 513.5375,
-        "sma50": 519.3216,
-        "sma200": 445.7544,
-        "bollinger_low": 472.7156,
-        "bollinger_high": 554.3594,
-        "atr": 6.9029,
-        "volatility": 35.95,
-        "sharpe": -0.137,
-        "max_drawdown_6m": 20.05,
-        "var_95_daily": 3.063,
-        "technical_score": 62,
+        "price": 472.95,
+        "momentum_1m": -9.22,
+        "momentum_3m": -7.29,
+        "rsi": 22.26,
+        "macd_histogram": -3.9173,
+        "sma20": 509.5525,
+        "sma50": 518.2976,
+        "sma200": 446.5055,
+        "bollinger_low": 462.3164,
+        "bollinger_high": 556.7886,
+        "atr": 6.2029,
+        "volatility": 35.83,
+        "sharpe": -0.213,
+        "max_drawdown_6m": 17.57,
+        "var_95_daily": 3.056,
+        "technical_score": 57,
         "fundamental_score": 58,
-        "composite_score": 60,
+        "composite_score": 58,
         "levels": {
-          "entry": 487.2,
-          "stop": 473.3942,
-          "target": 514.8116,
+          "entry": 472.95,
+          "stop": 460.5442,
+          "target": 497.7616,
           "rr": 2.0,
-          "stop_pct": 2.83,
-          "target_pct": 5.67
+          "stop_pct": 2.62,
+          "target_pct": 5.25
         },
         "kelly": null
       },
@@ -1003,7 +995,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 487.2 bajo trigger 559.15)",
+          "summary": "Sin señal: sin ruptura (precio 472.95 bajo trigger 559.15)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -1061,7 +1053,7 @@
         "module": "trading",
         "asset": "Microsoft",
         "ticker": "MSFT",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -1103,9 +1095,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 62,
+          "tech": 57,
           "fund": 58,
-          "composite": 60
+          "composite": 58
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -1126,31 +1118,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 354.0,
-        "momentum_1m": 2.72,
-        "momentum_3m": 8.88,
-        "rsi": 53.54,
-        "macd_histogram": 0.1054,
-        "sma20": 349.6215,
-        "sma50": 343.8334,
-        "sma200": 305.2787,
-        "bollinger_low": 336.1505,
-        "bollinger_high": 363.0925,
-        "atr": 3.3393,
-        "volatility": 27.52,
-        "sharpe": 0.811,
-        "max_drawdown_6m": 12.71,
-        "var_95_daily": 3.078,
-        "technical_score": 80,
+        "price": 350.07,
+        "momentum_1m": 5.47,
+        "momentum_3m": 6.66,
+        "rsi": 43.28,
+        "macd_histogram": -0.4435,
+        "sma20": 351.1735,
+        "sma50": 344.284,
+        "sma200": 306.1867,
+        "bollinger_low": 342.292,
+        "bollinger_high": 360.055,
+        "atr": 2.9557,
+        "volatility": 27.45,
+        "sharpe": 0.663,
+        "max_drawdown_6m": 11.59,
+        "var_95_daily": 3.07,
+        "technical_score": 68,
         "fundamental_score": 58,
-        "composite_score": 67,
+        "composite_score": 62,
         "levels": {
-          "entry": 354.0,
-          "stop": 347.3214,
-          "target": 367.3572,
+          "entry": 350.07,
+          "stop": 344.1586,
+          "target": 361.8928,
           "rr": 2.0,
-          "stop_pct": 1.89,
-          "target_pct": 3.77
+          "stop_pct": 1.69,
+          "target_pct": 3.38
         },
         "kelly": null
       },
@@ -1161,7 +1153,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 354.0 bajo trigger 360.83)",
+          "summary": "Sin señal: sin ruptura (precio 350.07 bajo trigger 360.83)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -1219,7 +1211,7 @@
         "module": "trading",
         "asset": "Apple",
         "ticker": "AAPL",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -1261,9 +1253,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 80,
+          "tech": 68,
           "fund": 58,
-          "composite": 67
+          "composite": 62
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -1284,31 +1276,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 295.16,
-        "momentum_1m": 5.47,
-        "momentum_3m": -11.9,
-        "rsi": 53.58,
-        "macd_histogram": 2.2554,
-        "sma20": 283.3715,
-        "sma50": 315.7058,
-        "sma200": 336.0667,
-        "bollinger_low": 266.3187,
-        "bollinger_high": 300.4243,
-        "atr": 6.9893,
-        "volatility": 39.29,
-        "sharpe": -0.342,
+        "price": 295.33,
+        "momentum_1m": 5.46,
+        "momentum_3m": -13.77,
+        "rsi": 50.94,
+        "macd_histogram": 3.8618,
+        "sma20": 285.186,
+        "sma50": 313.4894,
+        "sma200": 336.0045,
+        "bollinger_low": 266.246,
+        "bollinger_high": 304.126,
+        "atr": 7.1771,
+        "volatility": 39.04,
+        "sharpe": -0.3,
         "max_drawdown_6m": 29.75,
-        "var_95_daily": 3.628,
-        "technical_score": 32,
+        "var_95_daily": 3.625,
+        "technical_score": 40,
         "fundamental_score": 58,
-        "composite_score": 48,
+        "composite_score": 51,
         "levels": {
-          "entry": 295.16,
-          "stop": 281.1814,
-          "target": 323.1172,
+          "entry": 295.33,
+          "stop": 280.9758,
+          "target": 324.0384,
           "rr": 2.0,
-          "stop_pct": 4.74,
-          "target_pct": 9.47
+          "stop_pct": 4.86,
+          "target_pct": 9.72
         },
         "kelly": null
       },
@@ -1377,7 +1369,7 @@
         "module": "trading",
         "asset": "Alphabet",
         "ticker": "GOOGL",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -1419,9 +1411,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 32,
+          "tech": 40,
           "fund": 58,
-          "composite": 48
+          "composite": 51
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -1442,31 +1434,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 633.47,
-        "momentum_1m": 3.0,
-        "momentum_3m": 9.49,
-        "rsi": 48.07,
-        "macd_histogram": 4.0749,
-        "sma20": 616.414,
-        "sma50": 670.7042,
-        "sma200": 627.2511,
-        "bollinger_low": 576.1214,
-        "bollinger_high": 656.7066,
-        "atr": 14.6371,
-        "volatility": 47.33,
-        "sharpe": -0.139,
+        "price": 647.2829,
+        "momentum_1m": 4.23,
+        "momentum_3m": 5.99,
+        "rsi": 54.46,
+        "macd_histogram": 7.1622,
+        "sma20": 619.7886,
+        "sma50": 667.0523,
+        "sma200": 627.3321,
+        "bollinger_low": 575.4991,
+        "bollinger_high": 664.0781,
+        "atr": 14.8191,
+        "volatility": 47.06,
+        "sharpe": -0.085,
         "max_drawdown_6m": 27.87,
-        "var_95_daily": 4.195,
-        "technical_score": 64,
+        "var_95_daily": 4.194,
+        "technical_score": 56,
         "fundamental_score": 58,
-        "composite_score": 60,
+        "composite_score": 57,
         "levels": {
-          "entry": 633.47,
-          "stop": 604.1958,
-          "target": 692.0184,
+          "entry": 647.2829,
+          "stop": 617.6447,
+          "target": 706.5593,
           "rr": 2.0,
-          "stop_pct": 4.62,
-          "target_pct": 9.24
+          "stop_pct": 4.58,
+          "target_pct": 9.16
         },
         "kelly": null
       },
@@ -1477,7 +1469,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 633.47 bajo trigger 648.45)",
+          "summary": "Sin señal: sin ruptura (precio 647.28 bajo trigger 652.55)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -1535,7 +1527,7 @@
         "module": "trading",
         "asset": "Meta",
         "ticker": "META",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -1577,9 +1569,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 64,
+          "tech": 56,
           "fund": 58,
-          "composite": 60
+          "composite": 57
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -1600,31 +1592,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 258.74,
-        "momentum_1m": 7.65,
-        "momentum_3m": 1.5,
-        "rsi": 45.15,
-        "macd_histogram": -0.9445,
-        "sma20": 258.6235,
-        "sma50": 255.275,
-        "sma200": 246.327,
-        "bollinger_low": 242.6929,
-        "bollinger_high": 274.5541,
-        "atr": 6.025,
-        "volatility": 39.3,
-        "sharpe": 0.198,
+        "price": 264.71,
+        "momentum_1m": 5.59,
+        "momentum_3m": 2.24,
+        "rsi": 49.11,
+        "macd_histogram": 0.2779,
+        "sma20": 260.167,
+        "sma50": 255.5502,
+        "sma200": 246.9632,
+        "bollinger_low": 245.8182,
+        "bollinger_high": 274.5158,
+        "atr": 5.8343,
+        "volatility": 39.13,
+        "sharpe": 0.25,
         "max_drawdown_6m": 15.38,
-        "var_95_daily": 3.623,
-        "technical_score": 55,
+        "var_95_daily": 3.622,
+        "technical_score": 75,
         "fundamental_score": 58,
-        "composite_score": 57,
+        "composite_score": 65,
         "levels": {
-          "entry": 258.74,
-          "stop": 246.69,
-          "target": 282.84,
+          "entry": 264.71,
+          "stop": 253.0414,
+          "target": 288.0472,
           "rr": 2.0,
-          "stop_pct": 4.66,
-          "target_pct": 9.31
+          "stop_pct": 4.41,
+          "target_pct": 8.82
         },
         "kelly": null
       },
@@ -1635,7 +1627,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 258.74 bajo trigger 275.34)",
+          "summary": "Sin señal: sin ruptura (precio 264.71 bajo trigger 275.34)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -1693,7 +1685,7 @@
         "module": "trading",
         "asset": "Amazon",
         "ticker": "AMZN",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -1735,9 +1727,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 55,
+          "tech": 75,
           "fund": 58,
-          "composite": 57
+          "composite": 65
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -1758,31 +1750,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 413.73,
-        "momentum_1m": 3.48,
-        "momentum_3m": 16.19,
-        "rsi": 61.32,
-        "macd_histogram": 2.4442,
-        "sma20": 382.6785,
-        "sma50": 378.8338,
-        "sma200": 380.988,
-        "bollinger_low": 347.3781,
-        "bollinger_high": 417.9789,
-        "atr": 11.2529,
-        "volatility": 55.63,
-        "sharpe": -0.158,
+        "price": 418.36,
+        "momentum_1m": 4.98,
+        "momentum_3m": 11.16,
+        "rsi": 58.52,
+        "macd_histogram": 4.5233,
+        "sma20": 384.7035,
+        "sma50": 380.6062,
+        "sma200": 381.0618,
+        "bollinger_low": 343.2595,
+        "bollinger_high": 426.1475,
+        "atr": 11.5414,
+        "volatility": 55.76,
+        "sharpe": -0.13,
         "max_drawdown_6m": 29.86,
-        "var_95_daily": 5.945,
+        "var_95_daily": 5.939,
         "technical_score": 67,
         "fundamental_score": 58,
         "composite_score": 62,
         "levels": {
-          "entry": 413.73,
-          "stop": 391.2242,
-          "target": 458.7416,
+          "entry": 418.36,
+          "stop": 395.2772,
+          "target": 464.5256,
           "rr": 2.0,
-          "stop_pct": 5.44,
-          "target_pct": 10.88
+          "stop_pct": 5.52,
+          "target_pct": 11.03
         },
         "kelly": null
       },
@@ -1793,7 +1785,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 413.73 bajo trigger 414.23)",
+          "summary": "Sin señal: sin ruptura (precio 418.36 bajo trigger 425.66)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -1851,7 +1843,7 @@
         "module": "trading",
         "asset": "Tesla",
         "ticker": "TSLA",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -1916,31 +1908,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 61.58,
-        "momentum_1m": -0.81,
-        "momentum_3m": -23.8,
-        "rsi": 42.05,
-        "macd_histogram": 0.3125,
-        "sma20": 61.602,
-        "sma50": 65.7474,
-        "sma200": 79.4266,
-        "bollinger_low": 56.365,
-        "bollinger_high": 66.839,
-        "atr": 1.065,
-        "volatility": 35.49,
-        "sharpe": -1.666,
-        "max_drawdown_6m": 31.92,
-        "var_95_daily": 3.532,
+        "price": 60.64,
+        "momentum_1m": -4.38,
+        "momentum_3m": -26.65,
+        "rsi": 35.95,
+        "macd_histogram": 0.4234,
+        "sma20": 61.397,
+        "sma50": 65.2702,
+        "sma200": 79.2655,
+        "bollinger_low": 56.2293,
+        "bollinger_high": 66.5647,
+        "atr": 0.9914,
+        "volatility": 35.39,
+        "sharpe": -1.756,
+        "max_drawdown_6m": 31.43,
+        "var_95_daily": 3.523,
         "technical_score": 48,
         "fundamental_score": 58,
         "composite_score": 54,
         "levels": {
-          "entry": 61.58,
-          "stop": 59.45,
-          "target": 65.84,
+          "entry": 60.64,
+          "stop": 58.6572,
+          "target": 64.6056,
           "rr": 2.0,
-          "stop_pct": 3.46,
-          "target_pct": 6.92
+          "stop_pct": 3.27,
+          "target_pct": 6.54
         },
         "kelly": null
       },
@@ -2009,7 +2001,7 @@
         "module": "trading",
         "asset": "Netflix",
         "ticker": "NFLX",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -2074,31 +2066,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 128.59,
-        "momentum_1m": 15.91,
-        "momentum_3m": 21.06,
-        "rsi": 68.84,
-        "macd_histogram": 0.6624,
-        "sma20": 119.7915,
-        "sma50": 112.4704,
-        "sma200": 104.5092,
-        "bollinger_low": 111.974,
-        "bollinger_high": 127.609,
-        "atr": 1.795,
-        "volatility": 25.7,
-        "sharpe": 0.646,
+        "price": 129.67,
+        "momentum_1m": 13.57,
+        "momentum_3m": 21.01,
+        "rsi": 67.7,
+        "macd_histogram": 0.8224,
+        "sma20": 121.4595,
+        "sma50": 113.5224,
+        "sma200": 104.758,
+        "bollinger_low": 112.5002,
+        "bollinger_high": 130.4188,
+        "atr": 2.0214,
+        "volatility": 25.67,
+        "sharpe": 0.666,
         "max_drawdown_6m": 10.65,
         "var_95_daily": 2.929,
         "technical_score": 67,
         "fundamental_score": 58,
         "composite_score": 62,
         "levels": {
-          "entry": 128.59,
-          "stop": 123.6485,
-          "target": 138.4729,
-          "stop_pct": 3.84,
-          "target_pct": 7.69,
-          "rr": 2.0
+          "entry": 129.67,
+          "stop": 125.6272,
+          "target": 137.7556,
+          "rr": 2.0,
+          "stop_pct": 3.12,
+          "target_pct": 6.24
         },
         "kelly": null
       },
@@ -2106,24 +2098,12 @@
         "thesis": "",
         "premortem": "",
         "calibration": {
-          "signal": "COMPRAR",
-          "evidence": {
-            "hist_wr_pct": 44,
-            "interval_95_pct": [
-              36,
-              53
-            ],
-            "n_oos": 124,
-            "quality": "provisional (backtest OOS)"
-          },
-          "prob": null,
-          "prob_interval": null,
-          "horizon": "días-semanas",
-          "summary": "Ruptura de máximos en tendencia (trigger 127.48). Entry=128.59",
-          "conviction": "alta",
-          "source": "trend_joined_long",
-          "strategy": "trend_joined_long_v2",
-          "trigger": 127.48
+          "signal": "ESPERAR",
+          "prob": 50,
+          "prob_interval": 15,
+          "summary": "Sin señal: sin ruptura (precio 129.67 bajo trigger 131.59)",
+          "conviction": "baja",
+          "source": "trend_joined_long"
         },
         "audit": {
           "passed": true,
@@ -2179,7 +2159,7 @@
         "module": "trading",
         "asset": "Disney",
         "ticker": "DIS",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -2225,7 +2205,7 @@
           "fund": 58,
           "composite": 62
         },
-        "signal": "COMPRAR",
+        "signal": "ESPERAR",
         "audit_passed": true,
         "autodidacta": {
           "wr": null,
@@ -2244,31 +2224,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 36.27,
-        "momentum_1m": -6.21,
-        "momentum_3m": -4.85,
-        "rsi": 37.4,
-        "macd_histogram": -0.1004,
-        "sma20": 37.3145,
-        "sma50": 36.6702,
-        "sma200": 43.4507,
-        "bollinger_low": 33.2023,
-        "bollinger_high": 41.4267,
-        "atr": 1.0236,
-        "volatility": 35.36,
-        "sharpe": -1.603,
+        "price": 35.68,
+        "momentum_1m": -7.28,
+        "momentum_3m": -7.97,
+        "rsi": 40.57,
+        "macd_histogram": -0.0942,
+        "sma20": 36.9865,
+        "sma50": 36.647,
+        "sma200": 43.1662,
+        "bollinger_low": 32.8814,
+        "bollinger_high": 41.0916,
+        "atr": 1.0,
+        "volatility": 35.55,
+        "sharpe": -1.655,
         "max_drawdown_6m": 28.37,
-        "var_95_daily": 3.9,
-        "technical_score": 49,
+        "var_95_daily": 3.894,
+        "technical_score": 44,
         "fundamental_score": 58,
-        "composite_score": 54,
+        "composite_score": 52,
         "levels": {
-          "entry": 36.27,
-          "stop": 34.2228,
-          "target": 40.3644,
+          "entry": 35.68,
+          "stop": 33.68,
+          "target": 39.68,
           "rr": 2.0,
-          "stop_pct": 5.64,
-          "target_pct": 11.29
+          "stop_pct": 5.61,
+          "target_pct": 11.21
         },
         "kelly": null
       },
@@ -2337,7 +2317,7 @@
         "module": "trading",
         "asset": "Nike",
         "ticker": "NKE",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -2379,9 +2359,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 49,
+          "tech": 44,
           "fund": 58,
-          "composite": 54
+          "composite": 52
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -2402,31 +2382,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 109.26,
-        "momentum_1m": 5.39,
-        "momentum_3m": 2.93,
-        "rsi": 49.58,
-        "macd_histogram": -0.1761,
-        "sma20": 107.244,
-        "sma50": 100.979,
-        "sma200": 101.0096,
-        "bollinger_low": 103.0595,
-        "bollinger_high": 111.4285,
-        "atr": 1.5186,
-        "volatility": 25.16,
-        "sharpe": 0.691,
+        "price": 109.94,
+        "momentum_1m": 4.93,
+        "momentum_3m": 3.89,
+        "rsi": 50.12,
+        "macd_histogram": -0.0233,
+        "sma20": 107.756,
+        "sma50": 101.567,
+        "sma200": 101.1608,
+        "bollinger_low": 103.7575,
+        "bollinger_high": 111.7545,
+        "atr": 1.5264,
+        "volatility": 25.01,
+        "sharpe": 0.797,
         "max_drawdown_6m": 16.4,
-        "var_95_daily": 3.232,
+        "var_95_daily": 3.227,
         "technical_score": 55,
         "fundamental_score": 58,
         "composite_score": 57,
         "levels": {
-          "entry": 109.26,
-          "stop": 106.2228,
-          "target": 115.3344,
+          "entry": 109.94,
+          "stop": 106.8872,
+          "target": 116.0456,
           "rr": 2.0,
           "stop_pct": 2.78,
-          "target_pct": 5.56
+          "target_pct": 5.55
         },
         "kelly": null
       },
@@ -2437,7 +2417,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 109.26 bajo trigger 111.5)",
+          "summary": "Sin señal: sin ruptura (precio 109.94 bajo trigger 111.5)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -2495,7 +2475,7 @@
         "module": "trading",
         "asset": "Starbucks",
         "ticker": "SBUX",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -2560,31 +2540,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 278.42,
-        "momentum_1m": 7.86,
-        "momentum_3m": 6.63,
-        "rsi": 45.62,
-        "macd_histogram": -0.3781,
-        "sma20": 275.96,
-        "sma50": 255.1616,
-        "sma200": 279.1327,
-        "bollinger_low": 265.2657,
-        "bollinger_high": 286.6543,
-        "atr": 2.4629,
-        "volatility": 23.78,
-        "sharpe": -0.722,
+        "price": 272.97,
+        "momentum_1m": 3.78,
+        "momentum_3m": 5.14,
+        "rsi": 47.32,
+        "macd_histogram": -1.3465,
+        "sma20": 276.7655,
+        "sma50": 256.0928,
+        "sma200": 278.5807,
+        "bollinger_low": 269.0478,
+        "bollinger_high": 284.4832,
+        "atr": 2.4379,
+        "volatility": 23.98,
+        "sharpe": -0.644,
         "max_drawdown_6m": 19.81,
         "var_95_daily": 2.015,
         "technical_score": 46,
         "fundamental_score": 58,
         "composite_score": 53,
         "levels": {
-          "entry": 278.42,
-          "stop": 273.4942,
-          "target": 288.2716,
+          "entry": 272.97,
+          "stop": 268.0942,
+          "target": 282.7216,
           "rr": 2.0,
-          "stop_pct": 1.77,
-          "target_pct": 3.54
+          "stop_pct": 1.79,
+          "target_pct": 3.57
         },
         "kelly": null
       },
@@ -2595,7 +2575,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 278.42 bajo trigger 286.66)",
+          "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -2653,7 +2633,7 @@
         "module": "trading",
         "asset": "McDonalds",
         "ticker": "MCD",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -2718,31 +2698,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 95.94,
-        "momentum_1m": 1.98,
-        "momentum_3m": 9.02,
-        "rsi": 49.64,
-        "macd_histogram": -0.3792,
-        "sma20": 96.945,
-        "sma50": 92.6506,
-        "sma200": 84.349,
-        "bollinger_low": 94.3437,
-        "bollinger_high": 99.5463,
-        "atr": 0.895,
-        "volatility": 21.25,
-        "sharpe": 1.234,
+        "price": 95.13,
+        "momentum_1m": 0.35,
+        "momentum_3m": 7.12,
+        "rsi": 41.35,
+        "macd_histogram": -0.5813,
+        "sma20": 96.869,
+        "sma50": 92.9182,
+        "sma200": 84.5034,
+        "bollinger_low": 94.0306,
+        "bollinger_high": 99.7074,
+        "atr": 1.0071,
+        "volatility": 21.2,
+        "sharpe": 1.37,
         "max_drawdown_6m": 6.89,
-        "var_95_daily": 1.993,
-        "technical_score": 60,
+        "var_95_daily": 1.995,
+        "technical_score": 76,
         "fundamental_score": 58,
-        "composite_score": 59,
+        "composite_score": 65,
         "levels": {
-          "entry": 95.94,
-          "stop": 94.15,
-          "target": 99.52,
+          "entry": 95.13,
+          "stop": 93.1158,
+          "target": 99.1584,
           "rr": 2.0,
-          "stop_pct": 1.87,
-          "target_pct": 3.73
+          "stop_pct": 2.12,
+          "target_pct": 4.23
         },
         "kelly": null
       },
@@ -2753,7 +2733,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 95.94 bajo trigger 100.56)",
+          "summary": "Sin señal: sin ruptura (precio 95.13 bajo trigger 100.56)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -2811,7 +2791,7 @@
         "module": "trading",
         "asset": "CocaCola",
         "ticker": "KO",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -2853,9 +2833,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 60,
+          "tech": 76,
           "fund": 58,
-          "composite": 59
+          "composite": 65
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -2876,28 +2856,28 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 142.19,
-        "momentum_1m": 3.53,
+        "price": 142.43,
+        "momentum_1m": 3.76,
         "momentum_3m": 1.72,
-        "rsi": 50.65,
-        "macd_histogram": -0.2877,
-        "sma20": 142.238,
-        "sma50": 135.0006,
-        "sma200": 144.6425,
-        "bollinger_low": 137.9317,
-        "bollinger_high": 146.5443,
+        "rsi": 46.86,
+        "macd_histogram": -0.4006,
+        "sma20": 142.539,
+        "sma50": 135.4592,
+        "sma200": 144.4218,
+        "bollinger_low": 139.0074,
+        "bollinger_high": 146.0706,
         "atr": 1.715,
-        "volatility": 23.08,
-        "sharpe": -0.369,
+        "volatility": 23.12,
+        "sharpe": -0.357,
         "max_drawdown_6m": 15.4,
-        "var_95_daily": 2.293,
+        "var_95_daily": 2.29,
         "technical_score": 41,
         "fundamental_score": 58,
         "composite_score": 51,
         "levels": {
-          "entry": 142.19,
-          "stop": 138.76,
-          "target": 149.05,
+          "entry": 142.43,
+          "stop": 139.0,
+          "target": 149.29,
           "rr": 2.0,
           "stop_pct": 2.41,
           "target_pct": 4.82
@@ -2969,7 +2949,7 @@
         "module": "trading",
         "asset": "PepsiCo",
         "ticker": "PEP",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3034,31 +3014,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 130.03,
-        "momentum_1m": 5.28,
-        "momentum_3m": 22.76,
-        "rsi": 63.43,
-        "macd_histogram": -0.0553,
-        "sma20": 128.0195,
-        "sma50": 119.0212,
-        "sma200": 119.0296,
-        "bollinger_low": 123.2199,
-        "bollinger_high": 132.8191,
-        "atr": 1.1621,
-        "volatility": 26.62,
-        "sharpe": 0.483,
+        "price": 128.17,
+        "momentum_1m": 2.65,
+        "momentum_3m": 18.22,
+        "rsi": 56.4,
+        "macd_histogram": -0.5118,
+        "sma20": 128.168,
+        "sma50": 119.7804,
+        "sma200": 118.9935,
+        "bollinger_low": 123.5943,
+        "bollinger_high": 132.7417,
+        "atr": 1.3957,
+        "volatility": 26.4,
+        "sharpe": 0.362,
         "max_drawdown_6m": 15.21,
-        "var_95_daily": 2.73,
+        "var_95_daily": 2.727,
         "technical_score": 55,
         "fundamental_score": 58,
         "composite_score": 57,
         "levels": {
-          "entry": 130.03,
-          "stop": 127.7058,
-          "target": 134.6784,
+          "entry": 128.17,
+          "stop": 125.3786,
+          "target": 133.7528,
           "rr": 2.0,
-          "stop_pct": 1.79,
-          "target_pct": 3.57
+          "stop_pct": 2.18,
+          "target_pct": 4.36
         },
         "kelly": null
       },
@@ -3069,7 +3049,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 130.03 bajo trigger 133.19)",
+          "summary": "Sin señal: sin ruptura (precio 128.17 bajo trigger 133.19)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -3127,7 +3107,7 @@
         "module": "trading",
         "asset": "Walmart",
         "ticker": "WMT",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3192,31 +3172,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 322.31,
-        "momentum_1m": -4.37,
-        "momentum_3m": -9.2,
-        "rsi": 31.94,
-        "macd_histogram": -1.3445,
-        "sma20": 331.8925,
-        "sma50": 334.2552,
-        "sma200": 325.2925,
-        "bollinger_low": 307.744,
-        "bollinger_high": 356.041,
-        "atr": 3.9093,
-        "volatility": 21.85,
-        "sharpe": -0.031,
+        "price": 327.49,
+        "momentum_1m": -3.1,
+        "momentum_3m": -9.55,
+        "rsi": 36.43,
+        "macd_histogram": -0.1289,
+        "sma20": 330.5445,
+        "sma50": 333.4464,
+        "sma200": 325.5021,
+        "bollinger_low": 306.6983,
+        "bollinger_high": 354.3907,
+        "atr": 4.1843,
+        "volatility": 21.42,
+        "sharpe": 0.111,
         "max_drawdown_6m": 14.97,
-        "var_95_daily": 2.529,
-        "technical_score": 28,
+        "var_95_daily": 2.528,
+        "technical_score": 42,
         "fundamental_score": 58,
-        "composite_score": 46,
+        "composite_score": 52,
         "levels": {
-          "entry": 322.31,
-          "stop": 314.4914,
-          "target": 337.9472,
+          "entry": 327.49,
+          "stop": 319.1214,
+          "target": 344.2272,
           "rr": 2.0,
-          "stop_pct": 2.43,
-          "target_pct": 4.85
+          "stop_pct": 2.56,
+          "target_pct": 5.11
         },
         "kelly": null
       },
@@ -3256,7 +3236,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -3267,10 +3247,8 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "JPMorgan: divergencia tech/fund (28 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "reputation": {
           "wr": null,
@@ -3287,7 +3265,7 @@
         "module": "trading",
         "asset": "JPMorgan",
         "ticker": "JPM",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3313,7 +3291,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -3324,16 +3302,14 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "JPMorgan: divergencia tech/fund (28 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 28,
+          "tech": 42,
           "fund": 58,
-          "composite": 46
+          "composite": 52
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -3354,31 +3330,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 48.64,
-        "momentum_1m": -2.74,
-        "momentum_3m": -21.54,
-        "rsi": 36.9,
-        "macd_histogram": 0.0893,
-        "sma20": 49.523,
-        "sma50": 51.6948,
-        "sma200": 54.5578,
-        "bollinger_low": 47.2748,
-        "bollinger_high": 51.7712,
-        "atr": 0.5207,
-        "volatility": 22.6,
-        "sharpe": -0.594,
+        "price": 49.155,
+        "momentum_1m": -1.02,
+        "momentum_3m": -22.03,
+        "rsi": 40.12,
+        "macd_histogram": 0.1578,
+        "sma20": 49.4542,
+        "sma50": 51.3687,
+        "sma200": 54.5206,
+        "bollinger_low": 47.1736,
+        "bollinger_high": 51.7349,
+        "atr": 0.5475,
+        "volatility": 22.13,
+        "sharpe": -0.509,
         "max_drawdown_6m": 27.42,
-        "var_95_daily": 2.613,
+        "var_95_daily": 2.61,
         "technical_score": 48,
         "fundamental_score": 58,
         "composite_score": 54,
         "levels": {
-          "entry": 48.64,
-          "stop": 47.5986,
-          "target": 50.7228,
+          "entry": 49.155,
+          "stop": 48.06,
+          "target": 51.345,
           "rr": 2.0,
-          "stop_pct": 2.14,
-          "target_pct": 4.28
+          "stop_pct": 2.23,
+          "target_pct": 4.46
         },
         "kelly": null
       },
@@ -3447,7 +3423,7 @@
         "module": "trading",
         "asset": "BofA",
         "ticker": "BAC",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3512,31 +3488,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 830.53,
-        "momentum_1m": -7.16,
-        "momentum_3m": -17.16,
-        "rsi": 34.72,
-        "macd_histogram": -6.1945,
-        "sma20": 869.2745,
-        "sma50": 889.985,
-        "sma200": 951.0749,
-        "bollinger_low": 779.5385,
-        "bollinger_high": 959.0105,
-        "atr": 17.6893,
-        "volatility": 36.35,
-        "sharpe": -0.091,
+        "price": 851.5198,
+        "momentum_1m": -4.97,
+        "momentum_3m": -17.96,
+        "rsi": 34.82,
+        "macd_histogram": -0.3748,
+        "sma20": 864.561,
+        "sma50": 885.8182,
+        "sma200": 950.4717,
+        "bollinger_low": 776.3691,
+        "bollinger_high": 952.7529,
+        "atr": 17.7178,
+        "volatility": 35.69,
+        "sharpe": 0.022,
         "max_drawdown_6m": 31.37,
-        "var_95_daily": 3.442,
+        "var_95_daily": 3.444,
         "technical_score": 28,
         "fundamental_score": 58,
         "composite_score": 46,
         "levels": {
-          "entry": 830.53,
-          "stop": 795.1514,
-          "target": 901.2872,
+          "entry": 851.5198,
+          "stop": 816.0842,
+          "target": 922.391,
           "rr": 2.0,
-          "stop_pct": 4.26,
-          "target_pct": 8.52
+          "stop_pct": 4.16,
+          "target_pct": 8.32
         },
         "kelly": null
       },
@@ -3607,7 +3583,7 @@
         "module": "trading",
         "asset": "Goldman",
         "ticker": "GS",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3674,31 +3650,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 428.75,
-        "momentum_1m": 3.67,
-        "momentum_3m": 15.05,
-        "rsi": 54.85,
-        "macd_histogram": -0.295,
-        "sma20": 420.7985,
-        "sma50": 399.6154,
-        "sma200": 351.5106,
-        "bollinger_low": 403.5538,
-        "bollinger_high": 438.0432,
-        "atr": 4.8479,
-        "volatility": 21.7,
-        "sharpe": 0.921,
+        "price": 431.66,
+        "momentum_1m": 2.67,
+        "momentum_3m": 13.97,
+        "rsi": 54.08,
+        "macd_histogram": 0.2408,
+        "sma20": 421.3335,
+        "sma50": 402.1082,
+        "sma200": 352.6258,
+        "bollinger_low": 403.4458,
+        "bollinger_high": 439.2212,
+        "atr": 5.3536,
+        "volatility": 21.46,
+        "sharpe": 1.012,
         "max_drawdown_6m": 7.95,
         "var_95_daily": 2.404,
-        "technical_score": 60,
+        "technical_score": 80,
         "fundamental_score": 58,
-        "composite_score": 59,
+        "composite_score": 67,
         "levels": {
-          "entry": 428.75,
-          "stop": 419.0542,
-          "target": 448.1416,
+          "entry": 431.66,
+          "stop": 420.9528,
+          "target": 453.0744,
           "rr": 2.0,
-          "stop_pct": 2.26,
-          "target_pct": 4.52
+          "stop_pct": 2.48,
+          "target_pct": 4.96
         },
         "kelly": null
       },
@@ -3709,7 +3685,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 428.75 bajo trigger 442.23)",
+          "summary": "Sin señal: sin ruptura (precio 431.66 bajo trigger 442.23)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -3767,7 +3743,7 @@
         "module": "trading",
         "asset": "Visa",
         "ticker": "V",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3809,9 +3785,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 60,
+          "tech": 80,
           "fund": 58,
-          "composite": 59
+          "composite": 67
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -3832,31 +3808,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 663.77,
-        "momentum_1m": 4.04,
-        "momentum_3m": 14.23,
-        "rsi": 53.87,
-        "macd_histogram": -0.7109,
-        "sma20": 652.6135,
-        "sma50": 615.613,
-        "sma200": 547.2345,
-        "bollinger_low": 627.5068,
-        "bollinger_high": 677.7202,
-        "atr": 7.3457,
-        "volatility": 22.49,
-        "sharpe": 0.641,
+        "price": 674.66,
+        "momentum_1m": 4.25,
+        "momentum_3m": 15.19,
+        "rsi": 56.14,
+        "macd_histogram": 0.4499,
+        "sma20": 654.1535,
+        "sma50": 619.8638,
+        "sma200": 548.7134,
+        "bollinger_low": 627.2006,
+        "bollinger_high": 681.1064,
+        "atr": 8.1079,
+        "volatility": 22.37,
+        "sharpe": 0.744,
         "max_drawdown_6m": 8.31,
-        "var_95_daily": 2.432,
-        "technical_score": 60,
+        "var_95_daily": 2.435,
+        "technical_score": 67,
         "fundamental_score": 58,
-        "composite_score": 59,
+        "composite_score": 62,
         "levels": {
-          "entry": 663.77,
-          "stop": 649.0786,
-          "target": 693.1528,
+          "entry": 674.66,
+          "stop": 658.4442,
+          "target": 707.0916,
           "rr": 2.0,
-          "stop_pct": 2.21,
-          "target_pct": 4.43
+          "stop_pct": 2.4,
+          "target_pct": 4.81
         },
         "kelly": null
       },
@@ -3867,7 +3843,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 663.77 bajo trigger 681.99)",
+          "summary": "Sin señal: sin ruptura (precio 674.66 bajo trigger 681.99)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -3925,7 +3901,7 @@
         "module": "trading",
         "asset": "Mastercard",
         "ticker": "MA",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -3967,9 +3943,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 60,
+          "tech": 67,
           "fund": 58,
-          "composite": 59
+          "composite": 62
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -3990,31 +3966,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 171.02,
-        "momentum_1m": -0.31,
-        "momentum_3m": -16.84,
-        "rsi": 48.11,
-        "macd_histogram": 1.1124,
-        "sma20": 168.6085,
-        "sma50": 180.3254,
-        "sma200": 209.6223,
-        "bollinger_low": 156.9332,
-        "bollinger_high": 180.2838,
-        "atr": 2.5671,
-        "volatility": 36.5,
-        "sharpe": -0.385,
+        "price": 176.205,
+        "momentum_1m": 1.67,
+        "momentum_3m": -16.3,
+        "rsi": 52.14,
+        "macd_histogram": 2.0568,
+        "sma20": 168.6618,
+        "sma50": 179.3435,
+        "sma200": 208.9361,
+        "bollinger_low": 156.8605,
+        "bollinger_high": 180.463,
+        "atr": 2.7832,
+        "volatility": 36.06,
+        "sharpe": -0.557,
         "max_drawdown_6m": 35.1,
-        "var_95_daily": 3.749,
-        "technical_score": 40,
+        "var_95_daily": 3.751,
+        "technical_score": 32,
         "fundamental_score": 58,
-        "composite_score": 51,
+        "composite_score": 48,
         "levels": {
-          "entry": 171.02,
-          "stop": 165.8858,
-          "target": 181.2884,
+          "entry": 176.205,
+          "stop": 170.6386,
+          "target": 187.3378,
           "rr": 2.0,
-          "stop_pct": 3.0,
-          "target_pct": 6.0
+          "stop_pct": 3.16,
+          "target_pct": 6.32
         },
         "kelly": null
       },
@@ -4083,7 +4059,7 @@
         "module": "trading",
         "asset": "Boeing",
         "ticker": "BA",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -4125,9 +4101,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 40,
+          "tech": 32,
           "fund": 58,
-          "composite": 51
+          "composite": 48
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -4148,31 +4124,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 572.28,
-        "momentum_1m": -8.1,
-        "momentum_3m": -26.55,
-        "rsi": 43.52,
-        "macd_histogram": 6.5585,
-        "sma20": 572.246,
-        "sma50": 690.3654,
-        "sma200": 799.1721,
-        "bollinger_low": 513.0274,
-        "bollinger_high": 631.4646,
-        "atr": 14.65,
-        "volatility": 46.5,
-        "sharpe": -0.099,
+        "price": 592.45,
+        "momentum_1m": -5.05,
+        "momentum_3m": -25.96,
+        "rsi": 47.64,
+        "macd_histogram": 10.9257,
+        "sma20": 569.491,
+        "sma50": 681.5244,
+        "sma200": 797.3896,
+        "bollinger_low": 517.4882,
+        "bollinger_high": 621.4938,
+        "atr": 13.8514,
+        "volatility": 46.59,
+        "sharpe": -0.045,
         "max_drawdown_6m": 52.07,
-        "var_95_daily": 3.961,
-        "technical_score": 48,
+        "var_95_daily": 3.966,
+        "technical_score": 40,
         "fundamental_score": 58,
-        "composite_score": 54,
+        "composite_score": 51,
         "levels": {
-          "entry": 572.28,
-          "stop": 542.98,
-          "target": 630.88,
+          "entry": 592.45,
+          "stop": 564.7472,
+          "target": 647.8556,
           "rr": 2.0,
-          "stop_pct": 5.12,
-          "target_pct": 10.24
+          "stop_pct": 4.68,
+          "target_pct": 9.35
         },
         "kelly": null
       },
@@ -4241,7 +4217,7 @@
         "module": "trading",
         "asset": "Caterpillar",
         "ticker": "CAT",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -4283,9 +4259,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 48,
+          "tech": 40,
           "fund": 58,
-          "composite": 54
+          "composite": 51
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -4306,31 +4282,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 331.7,
-        "momentum_1m": 9.91,
-        "momentum_3m": 0.18,
-        "rsi": 47.56,
-        "macd_histogram": -0.3157,
-        "sma20": 325.1415,
-        "sma50": 314.9734,
-        "sma200": 324.3855,
-        "bollinger_low": 308.1972,
-        "bollinger_high": 342.0858,
-        "atr": 5.6229,
-        "volatility": 32.32,
-        "sharpe": 0.199,
+        "price": 339.8101,
+        "momentum_1m": 5.97,
+        "momentum_3m": 1.9,
+        "rsi": 48.15,
+        "macd_histogram": 1.1496,
+        "sma20": 327.16,
+        "sma50": 315.7452,
+        "sma200": 324.5571,
+        "bollinger_low": 309.2087,
+        "bollinger_high": 345.1113,
+        "atr": 5.6872,
+        "volatility": 31.87,
+        "sharpe": 0.358,
         "max_drawdown_6m": 25.07,
-        "var_95_daily": 3.543,
-        "technical_score": 55,
+        "var_95_daily": 3.542,
+        "technical_score": 67,
         "fundamental_score": 58,
-        "composite_score": 57,
+        "composite_score": 62,
         "levels": {
-          "entry": 331.7,
-          "stop": 320.4542,
-          "target": 354.1916,
+          "entry": 339.8101,
+          "stop": 328.4357,
+          "target": 362.5589,
           "rr": 2.0,
-          "stop_pct": 3.39,
-          "target_pct": 6.78
+          "stop_pct": 3.35,
+          "target_pct": 6.69
         },
         "kelly": null
       },
@@ -4341,7 +4317,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+          "summary": "Sin señal: sin ruptura (precio 339.81 bajo trigger 343.59)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -4399,7 +4375,7 @@
         "module": "trading",
         "asset": "GE",
         "ticker": "GE",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -4441,9 +4417,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 55,
+          "tech": 67,
           "fund": 58,
-          "composite": 57
+          "composite": 62
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -4464,31 +4440,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 161.5,
-        "momentum_1m": -13.75,
-        "momentum_3m": -1.85,
-        "rsi": 44.18,
-        "macd_histogram": -0.6397,
-        "sma20": 165.116,
-        "sma50": 168.7458,
-        "sma200": 157.0306,
-        "bollinger_low": 152.7079,
-        "bollinger_high": 177.5241,
-        "atr": 1.9836,
-        "volatility": 26.38,
-        "sharpe": 1.078,
+        "price": 163.51,
+        "momentum_1m": -7.86,
+        "momentum_3m": 0.8,
+        "rsi": 44.13,
+        "macd_histogram": 0.0373,
+        "sma20": 163.5405,
+        "sma50": 168.918,
+        "sma200": 157.1855,
+        "bollinger_low": 155.2168,
+        "bollinger_high": 171.8642,
+        "atr": 1.9486,
+        "volatility": 26.26,
+        "sharpe": 1.141,
         "max_drawdown_6m": 16.21,
-        "var_95_daily": 2.72,
-        "technical_score": 47,
+        "var_95_daily": 2.718,
+        "technical_score": 67,
         "fundamental_score": 58,
-        "composite_score": 54,
+        "composite_score": 62,
         "levels": {
-          "entry": 161.5,
-          "stop": 157.5328,
-          "target": 169.4344,
+          "entry": 163.51,
+          "stop": 159.6128,
+          "target": 171.3044,
           "rr": 2.0,
-          "stop_pct": 2.46,
-          "target_pct": 4.91
+          "stop_pct": 2.38,
+          "target_pct": 4.77
         },
         "kelly": null
       },
@@ -4499,7 +4475,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 161.5 bajo trigger 188.5)",
+          "summary": "Sin señal: sin ruptura (precio 163.51 bajo trigger 184.59)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -4557,7 +4533,7 @@
         "module": "trading",
         "asset": "Exxon",
         "ticker": "XOM",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -4599,9 +4575,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 47,
+          "tech": 67,
           "fund": 58,
-          "composite": 54
+          "composite": 62
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -4622,31 +4598,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 211.99,
-        "momentum_1m": -9.99,
-        "momentum_3m": 0.45,
-        "rsi": 51.75,
-        "macd_histogram": -0.3174,
-        "sma20": 213.5685,
-        "sma50": 215.1358,
-        "sma200": 197.3002,
-        "bollinger_low": 201.8106,
-        "bollinger_high": 225.3264,
-        "atr": 2.4679,
-        "volatility": 24.98,
-        "sharpe": 1.21,
+        "price": 216.0,
+        "momentum_1m": -4.12,
+        "momentum_3m": 2.21,
+        "rsi": 53.77,
+        "macd_histogram": 0.364,
+        "sma20": 212.397,
+        "sma50": 215.6064,
+        "sma200": 197.6268,
+        "bollinger_low": 204.4959,
+        "bollinger_high": 220.2981,
+        "atr": 2.5757,
+        "volatility": 24.96,
+        "sharpe": 1.311,
         "max_drawdown_6m": 12.7,
         "var_95_daily": 2.654,
-        "technical_score": 39,
+        "technical_score": 59,
         "fundamental_score": 58,
-        "composite_score": 50,
+        "composite_score": 58,
         "levels": {
-          "entry": 211.99,
-          "stop": 207.0542,
-          "target": 221.8616,
+          "entry": 216.0,
+          "stop": 210.8486,
+          "target": 226.3028,
           "rr": 2.0,
-          "stop_pct": 2.33,
-          "target_pct": 4.66
+          "stop_pct": 2.38,
+          "target_pct": 4.77
         },
         "kelly": null
       },
@@ -4657,7 +4633,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 211.99 bajo trigger 236.48)",
+          "summary": "Sin señal: sin ruptura (precio 216.0 bajo trigger 233.25)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -4715,7 +4691,7 @@
         "module": "trading",
         "asset": "Chevron",
         "ticker": "CVX",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -4757,9 +4733,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 39,
+          "tech": 59,
           "fund": 58,
-          "composite": 50
+          "composite": 58
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -4780,31 +4756,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 270.96,
-        "momentum_1m": -0.82,
-        "momentum_3m": -0.08,
-        "rsi": 37.46,
-        "macd_histogram": -1.0626,
-        "sma20": 275.632,
-        "sma50": 267.9462,
-        "sma200": 251.6502,
-        "bollinger_low": 264.3545,
-        "bollinger_high": 286.9095,
-        "atr": 3.175,
-        "volatility": 25.16,
-        "sharpe": 1.087,
+        "price": 270.0975,
+        "momentum_1m": 1.48,
+        "momentum_3m": -2.99,
+        "rsi": 40.12,
+        "macd_histogram": -1.3656,
+        "sma20": 275.5909,
+        "sma50": 267.8912,
+        "sma200": 251.8958,
+        "bollinger_low": 264.2037,
+        "bollinger_high": 286.9781,
+        "atr": 3.7277,
+        "volatility": 25.25,
+        "sharpe": 1.099,
         "max_drawdown_6m": 10.71,
-        "var_95_daily": 2.243,
+        "var_95_daily": 2.246,
         "technical_score": 63,
         "fundamental_score": 58,
         "composite_score": 60,
         "levels": {
-          "entry": 270.96,
-          "stop": 264.61,
-          "target": 283.66,
+          "entry": 270.0975,
+          "stop": 262.6421,
+          "target": 285.0083,
           "rr": 2.0,
-          "stop_pct": 2.34,
-          "target_pct": 4.69
+          "stop_pct": 2.76,
+          "target_pct": 5.52
         },
         "kelly": null
       },
@@ -4815,7 +4791,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 270.96 bajo trigger 290.25)",
+          "summary": "Sin señal: sin ruptura (precio 270.1 bajo trigger 290.25)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -4873,7 +4849,7 @@
         "module": "trading",
         "asset": "J&J",
         "ticker": "JNJ",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -4938,31 +4914,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 28.59,
-        "momentum_1m": -6.32,
-        "momentum_3m": 0.14,
-        "rsi": 41.06,
-        "macd_histogram": -0.047,
-        "sma20": 28.9125,
-        "sma50": 28.8886,
-        "sma200": 27.0476,
-        "bollinger_low": 26.9871,
-        "bollinger_high": 30.8379,
-        "atr": 0.2557,
-        "volatility": 21.7,
-        "sharpe": 0.321,
+        "price": 28.7783,
+        "momentum_1m": -4.07,
+        "momentum_3m": -0.11,
+        "rsi": 41.98,
+        "macd_histogram": 0.0107,
+        "sma20": 28.7314,
+        "sma50": 28.9162,
+        "sma200": 27.0581,
+        "bollinger_low": 27.0699,
+        "bollinger_high": 30.3929,
+        "atr": 0.2992,
+        "volatility": 21.79,
+        "sharpe": 0.46,
         "max_drawdown_6m": 11.01,
-        "var_95_daily": 2.527,
-        "technical_score": 63,
+        "var_95_daily": 2.528,
+        "technical_score": 67,
         "fundamental_score": 58,
-        "composite_score": 60,
+        "composite_score": 62,
         "levels": {
-          "entry": 28.59,
-          "stop": 28.0786,
-          "target": 29.6128,
+          "entry": 28.7783,
+          "stop": 28.1799,
+          "target": 29.9751,
           "rr": 2.0,
-          "stop_pct": 1.79,
-          "target_pct": 3.58
+          "stop_pct": 2.08,
+          "target_pct": 4.16
         },
         "kelly": null
       },
@@ -4973,7 +4949,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 28.59 bajo trigger 31.44)",
+          "summary": "Sin señal: sin ruptura (precio 28.78 bajo trigger 31.44)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -5031,7 +5007,7 @@
         "module": "trading",
         "asset": "Pfizer",
         "ticker": "PFE",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -5073,9 +5049,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 63,
+          "tech": 67,
           "fund": 58,
-          "composite": 60
+          "composite": 62
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -5096,31 +5072,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 1394.3199,
-        "momentum_1m": -1.64,
-        "momentum_3m": 20.2,
-        "rsi": 46.1,
-        "macd_histogram": -8.8165,
-        "sma20": 1399.4355,
-        "sma50": 1291.5894,
-        "sma200": 1126.7506,
-        "bollinger_low": 1339.1048,
-        "bollinger_high": 1459.7662,
-        "atr": 16.1364,
-        "volatility": 31.63,
-        "sharpe": 0.642,
+        "price": 1418.24,
+        "momentum_1m": 0.63,
+        "momentum_3m": 22.3,
+        "rsi": 46.33,
+        "macd_histogram": -6.6969,
+        "sma20": 1398.176,
+        "sma50": 1300.7924,
+        "sma200": 1130.3462,
+        "bollinger_low": 1336.815,
+        "bollinger_high": 1459.537,
+        "atr": 18.5179,
+        "volatility": 31.37,
+        "sharpe": 0.769,
         "max_drawdown_6m": 12.86,
-        "var_95_daily": 4.048,
+        "var_95_daily": 4.05,
         "technical_score": 60,
         "fundamental_score": 58,
         "composite_score": 59,
         "levels": {
-          "entry": 1394.3199,
-          "stop": 1362.0471,
-          "target": 1458.8655,
+          "entry": 1418.24,
+          "stop": 1381.2042,
+          "target": 1492.3116,
           "rr": 2.0,
-          "stop_pct": 2.31,
-          "target_pct": 4.63
+          "stop_pct": 2.61,
+          "target_pct": 5.22
         },
         "kelly": null
       },
@@ -5131,7 +5107,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 1394.32 bajo trigger 1475.25)",
+          "summary": "Sin señal: sin ruptura (precio 1418.24 bajo trigger 1475.25)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -5189,7 +5165,7 @@
         "module": "trading",
         "asset": "EliLilly",
         "ticker": "LLY",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -5254,31 +5230,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 355.13,
-        "momentum_1m": -12.74,
-        "momentum_3m": -10.39,
-        "rsi": 33.96,
-        "macd_histogram": -3.9364,
-        "sma20": 378.7515,
-        "sma50": 385.5758,
-        "sma200": 370.2503,
-        "bollinger_low": 318.5807,
-        "bollinger_high": 438.9223,
-        "atr": 9.4636,
-        "volatility": 30.96,
-        "sharpe": 0.1,
+        "price": 356.93,
+        "momentum_1m": -11.75,
+        "momentum_3m": -10.98,
+        "rsi": 32.79,
+        "macd_histogram": -1.6663,
+        "sma20": 373.884,
+        "sma50": 384.7162,
+        "sma200": 370.8765,
+        "bollinger_low": 314.3029,
+        "bollinger_high": 433.4651,
+        "atr": 9.5479,
+        "volatility": 30.26,
+        "sharpe": 0.156,
         "max_drawdown_6m": 24.26,
-        "var_95_daily": 4.532,
+        "var_95_daily": 4.527,
         "technical_score": 28,
         "fundamental_score": 58,
         "composite_score": 46,
         "levels": {
-          "entry": 355.13,
-          "stop": 336.2028,
-          "target": 392.9844,
+          "entry": 356.93,
+          "stop": 337.8342,
+          "target": 395.1216,
           "rr": 2.0,
-          "stop_pct": 5.33,
-          "target_pct": 10.66
+          "stop_pct": 5.35,
+          "target_pct": 10.7
         },
         "kelly": null
       },
@@ -5349,7 +5325,7 @@
         "module": "trading",
         "asset": "UnitedHealth",
         "ticker": "UNH",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -5416,31 +5392,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 243.8,
-        "momentum_1m": 9.96,
-        "momentum_3m": 58.03,
-        "rsi": 41.06,
-        "macd_histogram": 0.0857,
-        "sma20": 228.6235,
-        "sma50": 215.5793,
-        "sma200": 105.0512,
-        "bollinger_low": 186.2009,
-        "bollinger_high": 271.0461,
-        "atr": 10.0686,
-        "volatility": 172.08,
-        "sharpe": 1.694,
+        "price": 252.17,
+        "momentum_1m": 10.39,
+        "momentum_3m": 69.39,
+        "rsi": 51.25,
+        "macd_histogram": 2.1726,
+        "sma20": 230.695,
+        "sma50": 218.2833,
+        "sma200": 107.0739,
+        "bollinger_low": 187.0349,
+        "bollinger_high": 274.3551,
+        "atr": 9.9686,
+        "volatility": 171.97,
+        "sharpe": 1.781,
         "max_drawdown_6m": 34.16,
-        "var_95_daily": 11.154,
-        "technical_score": 88,
+        "var_95_daily": 11.146,
+        "technical_score": 80,
         "fundamental_score": 58,
-        "composite_score": 70,
+        "composite_score": 67,
         "levels": {
-          "entry": 243.8,
-          "stop": 223.6628,
-          "target": 284.0744,
+          "entry": 252.17,
+          "stop": 232.2328,
+          "target": 292.0444,
           "rr": 2.0,
-          "stop_pct": 8.26,
-          "target_pct": 16.52
+          "stop_pct": 7.91,
+          "target_pct": 15.81
         },
         "kelly": null
       },
@@ -5451,7 +5427,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 243.8 bajo trigger 280.8)",
+          "summary": "Sin señal: sin ruptura (precio 252.17 bajo trigger 280.8)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -5480,7 +5456,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -5491,10 +5467,8 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "Moderna: divergencia tech/fund (88 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "reputation": {
           "wr": null,
@@ -5511,7 +5485,7 @@
         "module": "trading",
         "asset": "Moderna",
         "ticker": "MRNA",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -5537,7 +5511,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -5548,16 +5522,14 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "Moderna: divergencia tech/fund (88 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 88,
+          "tech": 80,
           "fund": 58,
-          "composite": 70
+          "composite": 67
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -5578,31 +5550,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 59.16,
-        "momentum_1m": 3.77,
-        "momentum_3m": 12.9,
-        "rsi": 47.22,
-        "macd_histogram": -0.0139,
-        "sma20": 58.1645,
-        "sma50": 56.3841,
-        "sma200": 50.8491,
-        "bollinger_low": 54.7511,
-        "bollinger_high": 61.5779,
-        "atr": 1.1421,
-        "volatility": 42.3,
-        "sharpe": -0.218,
+        "price": 60.14,
+        "momentum_1m": 3.32,
+        "momentum_3m": 5.84,
+        "rsi": 52.2,
+        "macd_histogram": 0.2008,
+        "sma20": 58.304,
+        "sma50": 56.6695,
+        "sma200": 51.0425,
+        "bollinger_low": 54.7307,
+        "bollinger_high": 61.8773,
+        "atr": 1.0714,
+        "volatility": 41.79,
+        "sharpe": -0.187,
         "max_drawdown_6m": 16.26,
-        "var_95_daily": 4.215,
-        "technical_score": 60,
+        "var_95_daily": 4.211,
+        "technical_score": 80,
         "fundamental_score": 58,
-        "composite_score": 59,
+        "composite_score": 67,
         "levels": {
-          "entry": 59.16,
-          "stop": 56.8758,
-          "target": 63.7284,
+          "entry": 60.14,
+          "stop": 57.9972,
+          "target": 64.4256,
           "rr": 2.0,
-          "stop_pct": 3.86,
-          "target_pct": 7.72
+          "stop_pct": 3.56,
+          "target_pct": 7.13
         },
         "kelly": null
       },
@@ -5613,7 +5585,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 59.16 bajo trigger 60.87)",
+          "summary": "Sin señal: sin ruptura (precio 60.14 bajo trigger 60.87)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -5671,7 +5643,7 @@
         "module": "trading",
         "asset": "PayPal",
         "ticker": "PYPL",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -5713,9 +5685,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 60,
+          "tech": 80,
           "fund": 58,
-          "composite": 59
+          "composite": 67
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -5736,31 +5708,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 193.56,
-        "momentum_1m": -15.54,
-        "momentum_3m": -25.01,
-        "rsi": 33.84,
-        "macd_histogram": -0.375,
-        "sma20": 206.2385,
-        "sma50": 224.1122,
-        "sma200": 197.852,
-        "bollinger_low": 175.51,
-        "bollinger_high": 236.967,
-        "atr": 4.7257,
-        "volatility": 50.7,
-        "sharpe": -0.444,
+        "price": 195.255,
+        "momentum_1m": -12.13,
+        "momentum_3m": -26.16,
+        "rsi": 31.61,
+        "macd_histogram": 0.4862,
+        "sma20": 203.3068,
+        "sma50": 222.5131,
+        "sma200": 197.9307,
+        "bollinger_low": 174.5813,
+        "bollinger_high": 232.0322,
+        "atr": 4.4189,
+        "volatility": 50.14,
+        "sharpe": -0.464,
         "max_drawdown_6m": 31.69,
-        "var_95_daily": 4.16,
-        "technical_score": 28,
+        "var_95_daily": 4.154,
+        "technical_score": 48,
         "fundamental_score": 58,
-        "composite_score": 46,
+        "composite_score": 54,
         "levels": {
-          "entry": 193.56,
-          "stop": 184.1086,
-          "target": 212.4628,
+          "entry": 195.255,
+          "stop": 186.4172,
+          "target": 212.9306,
           "rr": 2.0,
-          "stop_pct": 4.88,
-          "target_pct": 9.77
+          "stop_pct": 4.53,
+          "target_pct": 9.05
         },
         "kelly": null
       },
@@ -5771,7 +5743,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 193.56 bajo trigger 234.62)",
+          "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -5800,7 +5772,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -5811,10 +5783,8 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "Salesforce: divergencia tech/fund (28 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "reputation": {
           "wr": null,
@@ -5831,7 +5801,7 @@
         "module": "trading",
         "asset": "Salesforce",
         "ticker": "CRM",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -5857,7 +5827,7 @@
             },
             {
               "check": "scores_consistentes",
-              "ok": false
+              "ok": true
             },
             {
               "check": "precio_valido",
@@ -5868,16 +5838,14 @@
               "ok": true
             }
           ],
-          "warnings": [
-            "Salesforce: divergencia tech/fund (28 vs 58)"
-          ],
-          "score": 88
+          "warnings": [],
+          "score": 100
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 28,
+          "tech": 48,
           "fund": 58,
-          "composite": 46
+          "composite": 54
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -5898,31 +5866,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 110.44,
-        "momentum_1m": -15.48,
-        "momentum_3m": -21.85,
-        "rsi": 43.15,
-        "macd_histogram": -0.428,
-        "sma20": 116.169,
-        "sma50": 128.5012,
-        "sma200": 151.9583,
-        "bollinger_low": 100.7831,
-        "bollinger_high": 131.5549,
-        "atr": 4.875,
-        "volatility": 64.31,
-        "sharpe": -1.047,
-        "max_drawdown_6m": 58.63,
-        "var_95_daily": 6.065,
+        "price": 106.6751,
+        "momentum_1m": -15.46,
+        "momentum_3m": -30.75,
+        "rsi": 31.85,
+        "macd_histogram": -0.0917,
+        "sma20": 114.6938,
+        "sma50": 126.8641,
+        "sma200": 151.4673,
+        "bollinger_low": 99.4107,
+        "bollinger_high": 129.9769,
+        "atr": 4.2718,
+        "volatility": 63.74,
+        "sharpe": -1.096,
+        "max_drawdown_6m": 57.18,
+        "var_95_daily": 6.049,
         "technical_score": 28,
         "fundamental_score": 58,
         "composite_score": 46,
         "levels": {
-          "entry": 110.44,
-          "stop": 100.69,
-          "target": 129.94,
+          "entry": 106.6751,
+          "stop": 98.1315,
+          "target": 123.7623,
           "rr": 2.0,
-          "stop_pct": 8.83,
-          "target_pct": 17.66
+          "stop_pct": 8.01,
+          "target_pct": 16.02
         },
         "kelly": null
       },
@@ -5993,7 +5961,7 @@
         "module": "trading",
         "asset": "Oracle",
         "ticker": "ORCL",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -6060,31 +6028,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 65.84,
-        "momentum_1m": 0.9,
-        "momentum_3m": -12.49,
-        "rsi": 31.81,
-        "macd_histogram": -0.2012,
-        "sma20": 67.774,
-        "sma50": 68.3888,
-        "sma200": 72.2192,
-        "bollinger_low": 63.1931,
-        "bollinger_high": 72.3549,
-        "atr": 1.0464,
+        "price": 66.44,
+        "momentum_1m": -0.24,
+        "momentum_3m": -12.53,
+        "rsi": 34.3,
+        "macd_histogram": -0.0694,
+        "sma20": 67.7285,
+        "sma50": 68.2222,
+        "sma200": 72.1786,
+        "bollinger_low": 63.0901,
+        "bollinger_high": 72.3669,
+        "atr": 0.9643,
         "volatility": 35.66,
-        "sharpe": -0.924,
+        "sharpe": -0.899,
         "max_drawdown_6m": 21.01,
-        "var_95_daily": 3.816,
+        "var_95_daily": 3.81,
         "technical_score": 28,
         "fundamental_score": 58,
         "composite_score": 46,
         "levels": {
-          "entry": 65.84,
-          "stop": 63.7472,
-          "target": 70.0256,
+          "entry": 66.44,
+          "stop": 64.5114,
+          "target": 70.2972,
           "rr": 2.0,
-          "stop_pct": 3.18,
-          "target_pct": 6.36
+          "stop_pct": 2.9,
+          "target_pct": 5.81
         },
         "kelly": null
       },
@@ -6155,7 +6123,7 @@
         "module": "trading",
         "asset": "Uber",
         "ticker": "UBER",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -6222,31 +6190,31 @@
         "unit": "USD"
       },
       "quant": {
-        "price": 178.11,
-        "momentum_1m": 8.35,
-        "momentum_3m": -2.43,
-        "rsi": 36.38,
-        "macd_histogram": -0.8051,
-        "sma20": 178.4025,
-        "sma50": 170.4131,
-        "sma200": 151.8003,
-        "bollinger_low": 164.3299,
-        "bollinger_high": 192.4751,
-        "atr": 3.1929,
-        "volatility": 43.82,
-        "sharpe": 1.009,
+        "price": 185.0,
+        "momentum_1m": 10.8,
+        "momentum_3m": -0.13,
+        "rsi": 54.56,
+        "macd_histogram": 0.1896,
+        "sma20": 179.976,
+        "sma50": 171.2309,
+        "sma200": 152.4201,
+        "bollinger_low": 167.094,
+        "bollinger_high": 192.858,
+        "atr": 3.0307,
+        "volatility": 44.05,
+        "sharpe": 1.071,
         "max_drawdown_6m": 21.48,
-        "var_95_daily": 3.981,
-        "technical_score": 63,
+        "var_95_daily": 3.989,
+        "technical_score": 75,
         "fundamental_score": 58,
-        "composite_score": 60,
+        "composite_score": 65,
         "levels": {
-          "entry": 178.11,
-          "stop": 171.7242,
-          "target": 190.8816,
+          "entry": 185.0,
+          "stop": 178.9386,
+          "target": 197.1228,
           "rr": 2.0,
-          "stop_pct": 3.59,
-          "target_pct": 7.17
+          "stop_pct": 3.28,
+          "target_pct": 6.55
         },
         "kelly": null
       },
@@ -6257,7 +6225,7 @@
           "signal": "ESPERAR",
           "prob": 50,
           "prob_interval": 15,
-          "summary": "Sin señal: sin ruptura (precio 178.11 bajo trigger 197.87)",
+          "summary": "Sin señal: sin ruptura (precio 185.0 bajo trigger 197.87)",
           "conviction": "baja",
           "source": "trend_joined_long"
         },
@@ -6315,7 +6283,7 @@
         "module": "trading",
         "asset": "Airbnb",
         "ticker": "ABNB",
-        "timestamp": "01/12/2026 13:37 UTC",
+        "timestamp": "02/12/2026 14:45 UTC",
         "audit": {
           "passed": true,
           "checks": [
@@ -6357,9 +6325,9 @@
         },
         "claude_calls": 0,
         "scores": {
-          "tech": 63,
+          "tech": 75,
           "fund": 58,
-          "composite": 60
+          "composite": 65
         },
         "signal": "ESPERAR",
         "audit_passed": true,
@@ -6376,14 +6344,14 @@
   "backtesting": [],
   "macro": {
     "fx_rates": {
-      "BRL": 5.5593,
-      "CNY": 6.6525,
-      "EUR": 0.91794,
-      "GBP": 0.76639,
-      "IDR": 18395,
-      "INR": 92.31,
-      "MXN": 19.6989,
-      "PLN": 4.1068
+      "BRL": 5.5566,
+      "CNY": 6.6646,
+      "EUR": 0.91684,
+      "GBP": 0.76596,
+      "IDR": 18361,
+      "INR": 92.5,
+      "MXN": 19.5819,
+      "PLN": 4.0731
     },
     "fred": {
       "fed_funds_rate": 3.88,
@@ -6392,45 +6360,130 @@
       "cpi_yoy": 4.08
     },
     "eia_crude": null,
-    "timestamp": "01/12/2026 13:37 UTC"
+    "timestamp": "02/12/2026 14:45 UTC"
   },
   "ranking": [
     {
       "rank": 1,
-      "name": "Moderna",
-      "type": "health",
-      "category": "commodity",
-      "score": 70,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 172.08,
-      "sharpe": 1.694,
-      "price": 243.8,
-      "summary": "Sin señal: sin ruptura (precio 243.8 bajo trigger 280.8)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 2,
-      "name": "Apple",
-      "type": "tech",
+      "name": "Visa",
+      "type": "financial",
       "category": "commodity",
       "score": 67,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 27.52,
-      "sharpe": 0.811,
-      "price": 354.0,
-      "summary": "Sin señal: sin ruptura (precio 354.0 bajo trigger 360.83)",
+      "vol": 21.46,
+      "sharpe": 1.012,
+      "price": 431.66,
+      "summary": "Sin señal: sin ruptura (precio 431.66 bajo trigger 442.23)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 2,
+      "name": "Moderna",
+      "type": "health",
+      "category": "commodity",
+      "score": 67,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 171.97,
+      "sharpe": 1.781,
+      "price": 252.17,
+      "summary": "Sin señal: sin ruptura (precio 252.17 bajo trigger 280.8)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
       "rank": 3,
+      "name": "PayPal",
+      "type": "financial",
+      "category": "commodity",
+      "score": 67,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 41.79,
+      "sharpe": -0.187,
+      "price": 60.14,
+      "summary": "Sin señal: sin ruptura (precio 60.14 bajo trigger 60.87)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 4,
+      "name": "Amazon",
+      "type": "consumer",
+      "category": "commodity",
+      "score": 65,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 39.13,
+      "sharpe": 0.25,
+      "price": 264.71,
+      "summary": "Sin señal: sin ruptura (precio 264.71 bajo trigger 275.34)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 5,
+      "name": "CocaCola",
+      "type": "consumer",
+      "category": "commodity",
+      "score": 65,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 21.2,
+      "sharpe": 1.37,
+      "price": 95.13,
+      "summary": "Sin señal: sin ruptura (precio 95.13 bajo trigger 100.56)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 6,
+      "name": "Airbnb",
+      "type": "consumer",
+      "category": "commodity",
+      "score": 65,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 44.05,
+      "sharpe": 1.071,
+      "price": 185.0,
+      "summary": "Sin señal: sin ruptura (precio 185.0 bajo trigger 197.87)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 7,
+      "name": "Apple",
+      "type": "tech",
+      "category": "commodity",
+      "score": 62,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 27.45,
+      "sharpe": 0.663,
+      "price": 350.07,
+      "summary": "Sin señal: sin ruptura (precio 350.07 bajo trigger 360.83)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 8,
       "name": "Tesla",
       "type": "consumer",
       "category": "commodity",
@@ -6439,66 +6492,100 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 55.63,
-      "sharpe": -0.158,
-      "price": 413.73,
-      "summary": "Sin señal: sin ruptura (precio 413.73 bajo trigger 414.23)",
+      "vol": 55.76,
+      "sharpe": -0.13,
+      "price": 418.36,
+      "summary": "Sin señal: sin ruptura (precio 418.36 bajo trigger 425.66)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 4,
+      "rank": 9,
       "name": "Disney",
       "type": "consumer",
       "category": "commodity",
       "score": 62,
-      "signal": "COMPRAR",
-      "prob": null,
-      "prob_interval": null,
-      "kelly": null,
-      "vol": 25.7,
-      "sharpe": 0.646,
-      "price": 128.59,
-      "summary": "Ruptura de máximos en tendencia (trigger 127.48). Entry=128.59",
-      "conviction": "alta",
-      "audit_passed": true
-    },
-    {
-      "rank": 5,
-      "name": "Microsoft",
-      "type": "tech",
-      "category": "commodity",
-      "score": 60,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 35.95,
-      "sharpe": -0.137,
-      "price": 487.2,
-      "summary": "Sin señal: sin ruptura (precio 487.2 bajo trigger 559.15)",
+      "vol": 25.67,
+      "sharpe": 0.666,
+      "price": 129.67,
+      "summary": "Sin señal: sin ruptura (precio 129.67 bajo trigger 131.59)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 6,
-      "name": "Meta",
-      "type": "tech",
+      "rank": 10,
+      "name": "Mastercard",
+      "type": "financial",
       "category": "commodity",
-      "score": 60,
+      "score": 62,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 47.33,
-      "sharpe": -0.139,
-      "price": 633.47,
-      "summary": "Sin señal: sin ruptura (precio 633.47 bajo trigger 648.45)",
+      "vol": 22.37,
+      "sharpe": 0.744,
+      "price": 674.66,
+      "summary": "Sin señal: sin ruptura (precio 674.66 bajo trigger 681.99)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 7,
+      "rank": 11,
+      "name": "GE",
+      "type": "industrial",
+      "category": "commodity",
+      "score": 62,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 31.87,
+      "sharpe": 0.358,
+      "price": 339.8101,
+      "summary": "Sin señal: sin ruptura (precio 339.81 bajo trigger 343.59)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 12,
+      "name": "Exxon",
+      "type": "energy",
+      "category": "commodity",
+      "score": 62,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 26.26,
+      "sharpe": 1.141,
+      "price": 163.51,
+      "summary": "Sin señal: sin ruptura (precio 163.51 bajo trigger 184.59)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 13,
+      "name": "Pfizer",
+      "type": "health",
+      "category": "commodity",
+      "score": 62,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 21.79,
+      "sharpe": 0.46,
+      "price": 28.7783,
+      "summary": "Sin señal: sin ruptura (precio 28.78 bajo trigger 31.44)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 14,
       "name": "J&J",
       "type": "health",
       "category": "commodity",
@@ -6507,100 +6594,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 25.16,
-      "sharpe": 1.087,
-      "price": 270.96,
-      "summary": "Sin señal: sin ruptura (precio 270.96 bajo trigger 290.25)",
+      "vol": 25.25,
+      "sharpe": 1.099,
+      "price": 270.0975,
+      "summary": "Sin señal: sin ruptura (precio 270.1 bajo trigger 290.25)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 8,
-      "name": "Pfizer",
-      "type": "health",
-      "category": "commodity",
-      "score": 60,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 21.7,
-      "sharpe": 0.321,
-      "price": 28.59,
-      "summary": "Sin señal: sin ruptura (precio 28.59 bajo trigger 31.44)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 9,
-      "name": "Airbnb",
-      "type": "consumer",
-      "category": "commodity",
-      "score": 60,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 43.82,
-      "sharpe": 1.009,
-      "price": 178.11,
-      "summary": "Sin señal: sin ruptura (precio 178.11 bajo trigger 197.87)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 10,
-      "name": "CocaCola",
-      "type": "consumer",
-      "category": "commodity",
-      "score": 59,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 21.25,
-      "sharpe": 1.234,
-      "price": 95.94,
-      "summary": "Sin señal: sin ruptura (precio 95.94 bajo trigger 100.56)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 11,
-      "name": "Visa",
-      "type": "financial",
-      "category": "commodity",
-      "score": 59,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 21.7,
-      "sharpe": 0.921,
-      "price": 428.75,
-      "summary": "Sin señal: sin ruptura (precio 428.75 bajo trigger 442.23)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 12,
-      "name": "Mastercard",
-      "type": "financial",
-      "category": "commodity",
-      "score": 59,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 22.49,
-      "sharpe": 0.641,
-      "price": 663.77,
-      "summary": "Sin señal: sin ruptura (precio 663.77 bajo trigger 681.99)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 13,
+      "rank": 15,
       "name": "EliLilly",
       "type": "health",
       "category": "commodity",
@@ -6609,49 +6611,66 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 31.63,
-      "sharpe": 0.642,
-      "price": 1394.3199,
-      "summary": "Sin señal: sin ruptura (precio 1394.32 bajo trigger 1475.25)",
+      "vol": 31.37,
+      "sharpe": 0.769,
+      "price": 1418.24,
+      "summary": "Sin señal: sin ruptura (precio 1418.24 bajo trigger 1475.25)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 14,
-      "name": "PayPal",
-      "type": "financial",
+      "rank": 16,
+      "name": "Microsoft",
+      "type": "tech",
       "category": "commodity",
-      "score": 59,
+      "score": 58,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 42.3,
-      "sharpe": -0.218,
-      "price": 59.16,
-      "summary": "Sin señal: sin ruptura (precio 59.16 bajo trigger 60.87)",
+      "vol": 35.83,
+      "sharpe": -0.213,
+      "price": 472.95,
+      "summary": "Sin señal: sin ruptura (precio 472.95 bajo trigger 559.15)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 15,
-      "name": "Amazon",
-      "type": "consumer",
+      "rank": 17,
+      "name": "Chevron",
+      "type": "energy",
+      "category": "commodity",
+      "score": 58,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 24.96,
+      "sharpe": 1.311,
+      "price": 216.0,
+      "summary": "Sin señal: sin ruptura (precio 216.0 bajo trigger 233.25)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 18,
+      "name": "Meta",
+      "type": "tech",
       "category": "commodity",
       "score": 57,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 39.3,
-      "sharpe": 0.198,
-      "price": 258.74,
-      "summary": "Sin señal: sin ruptura (precio 258.74 bajo trigger 275.34)",
+      "vol": 47.06,
+      "sharpe": -0.085,
+      "price": 647.2829,
+      "summary": "Sin señal: sin ruptura (precio 647.28 bajo trigger 652.55)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 16,
+      "rank": 19,
       "name": "Starbucks",
       "type": "consumer",
       "category": "commodity",
@@ -6660,15 +6679,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 25.16,
-      "sharpe": 0.691,
-      "price": 109.26,
-      "summary": "Sin señal: sin ruptura (precio 109.26 bajo trigger 111.5)",
+      "vol": 25.01,
+      "sharpe": 0.797,
+      "price": 109.94,
+      "summary": "Sin señal: sin ruptura (precio 109.94 bajo trigger 111.5)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 17,
+      "rank": 20,
       "name": "Walmart",
       "type": "consumer",
       "category": "commodity",
@@ -6677,32 +6696,32 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 26.62,
-      "sharpe": 0.483,
-      "price": 130.03,
-      "summary": "Sin señal: sin ruptura (precio 130.03 bajo trigger 133.19)",
+      "vol": 26.4,
+      "sharpe": 0.362,
+      "price": 128.17,
+      "summary": "Sin señal: sin ruptura (precio 128.17 bajo trigger 133.19)",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 18,
-      "name": "GE",
-      "type": "industrial",
+      "rank": 21,
+      "name": "Qualcomm",
+      "type": "tech",
       "category": "commodity",
-      "score": 57,
+      "score": 56,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 32.32,
-      "sharpe": 0.199,
-      "price": 331.7,
+      "vol": 58.71,
+      "sharpe": -0.095,
+      "price": 167.72,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 19,
+      "rank": 22,
       "name": "NVIDIA",
       "type": "tech",
       "category": "commodity",
@@ -6711,15 +6730,49 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 61.45,
-      "sharpe": -0.369,
-      "price": 152.55,
+      "vol": 61.54,
+      "sharpe": -0.442,
+      "price": 150.66,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 20,
+      "rank": 23,
+      "name": "AMD",
+      "type": "tech",
+      "category": "commodity",
+      "score": 54,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 83.84,
+      "sharpe": 0.954,
+      "price": 459.12,
+      "summary": "Sin señal: sin ruptura (precio 459.12 bajo trigger 594.0)",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 24,
+      "name": "Micron",
+      "type": "tech",
+      "category": "commodity",
+      "score": 54,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 95.9,
+      "sharpe": 1.234,
+      "price": 726.16,
+      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 25,
       "name": "Netflix",
       "type": "consumer",
       "category": "commodity",
@@ -6728,32 +6781,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 35.49,
-      "sharpe": -1.666,
-      "price": 61.58,
+      "vol": 35.39,
+      "sharpe": -1.756,
+      "price": 60.64,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 21,
-      "name": "Nike",
-      "type": "consumer",
-      "category": "commodity",
-      "score": 54,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 35.36,
-      "sharpe": -1.603,
-      "price": 36.27,
-      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 22,
+      "rank": 26,
       "name": "BofA",
       "type": "financial",
       "category": "commodity",
@@ -6762,66 +6798,32 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 22.6,
-      "sharpe": -0.594,
-      "price": 48.64,
+      "vol": 22.13,
+      "sharpe": -0.509,
+      "price": 49.155,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 23,
-      "name": "Caterpillar",
-      "type": "industrial",
-      "category": "commodity",
-      "score": 54,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 46.5,
-      "sharpe": -0.099,
-      "price": 572.28,
-      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 24,
-      "name": "Exxon",
-      "type": "energy",
-      "category": "commodity",
-      "score": 54,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 26.38,
-      "sharpe": 1.078,
-      "price": 161.5,
-      "summary": "Sin señal: sin ruptura (precio 161.5 bajo trigger 188.5)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 25,
-      "name": "Qualcomm",
+      "rank": 27,
+      "name": "Salesforce",
       "type": "tech",
       "category": "commodity",
-      "score": 53,
+      "score": 54,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 59.08,
-      "sharpe": -0.036,
-      "price": 170.73,
-      "summary": "Sin señal: sin ruptura (precio 170.73 bajo trigger 185.59)",
+      "vol": 50.14,
+      "sharpe": -0.464,
+      "price": 195.255,
+      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 26,
+      "rank": 28,
       "name": "McDonalds",
       "type": "consumer",
       "category": "commodity",
@@ -6830,16 +6832,50 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 23.78,
-      "sharpe": -0.722,
-      "price": 278.42,
-      "summary": "Sin señal: sin ruptura (precio 278.42 bajo trigger 286.66)",
+      "vol": 23.98,
+      "sharpe": -0.644,
+      "price": 272.97,
+      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 27,
-      "name": "Micron",
+      "rank": 29,
+      "name": "Nike",
+      "type": "consumer",
+      "category": "commodity",
+      "score": 52,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 35.55,
+      "sharpe": -1.655,
+      "price": 35.68,
+      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 30,
+      "name": "JPMorgan",
+      "type": "financial",
+      "category": "commodity",
+      "score": 52,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 21.42,
+      "sharpe": 0.111,
+      "price": 327.49,
+      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 31,
+      "name": "Broadcom",
       "type": "tech",
       "category": "commodity",
       "score": 51,
@@ -6847,15 +6883,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 96.17,
-      "sharpe": 1.192,
-      "price": 690.46,
+      "vol": 52.87,
+      "sharpe": -0.315,
+      "price": 338.135,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 28,
+      "rank": 32,
       "name": "Intel",
       "type": "tech",
       "category": "commodity",
@@ -6864,15 +6900,32 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 93.71,
-      "sharpe": 0.393,
-      "price": 59.2,
+      "vol": 94.01,
+      "sharpe": 0.325,
+      "price": 59.81,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 29,
+      "rank": 33,
+      "name": "Alphabet",
+      "type": "tech",
+      "category": "commodity",
+      "score": 51,
+      "signal": "ESPERAR",
+      "prob": 50,
+      "prob_interval": 15,
+      "kelly": null,
+      "vol": 39.04,
+      "sharpe": -0.3,
+      "price": 295.33,
+      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
+      "conviction": "baja",
+      "audit_passed": true
+    },
+    {
+      "rank": 34,
       "name": "PepsiCo",
       "type": "consumer",
       "category": "commodity",
@@ -6881,16 +6934,16 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 23.08,
-      "sharpe": -0.369,
-      "price": 142.19,
+      "vol": 23.12,
+      "sharpe": -0.357,
+      "price": 142.43,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 30,
-      "name": "Boeing",
+      "rank": 35,
+      "name": "Caterpillar",
       "type": "industrial",
       "category": "commodity",
       "score": 51,
@@ -6898,83 +6951,32 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 36.5,
-      "sharpe": -0.385,
-      "price": 171.02,
+      "vol": 46.59,
+      "sharpe": -0.045,
+      "price": 592.45,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 31,
-      "name": "Chevron",
-      "type": "energy",
-      "category": "commodity",
-      "score": 50,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 24.98,
-      "sharpe": 1.21,
-      "price": 211.99,
-      "summary": "Sin señal: sin ruptura (precio 211.99 bajo trigger 236.48)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 32,
-      "name": "Alphabet",
-      "type": "tech",
+      "rank": 36,
+      "name": "Boeing",
+      "type": "industrial",
       "category": "commodity",
       "score": 48,
       "signal": "ESPERAR",
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 39.29,
-      "sharpe": -0.342,
-      "price": 295.16,
+      "vol": 36.06,
+      "sharpe": -0.557,
+      "price": 176.205,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 33,
-      "name": "AMD",
-      "type": "tech",
-      "category": "commodity",
-      "score": 46,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 83.36,
-      "sharpe": 0.851,
-      "price": 427.78,
-      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 34,
-      "name": "JPMorgan",
-      "type": "financial",
-      "category": "commodity",
-      "score": 46,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 21.85,
-      "sharpe": -0.031,
-      "price": 322.31,
-      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 35,
+      "rank": 37,
       "name": "Goldman",
       "type": "financial",
       "category": "commodity",
@@ -6983,15 +6985,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 36.35,
-      "sharpe": -0.091,
-      "price": 830.53,
+      "vol": 35.69,
+      "sharpe": 0.022,
+      "price": 851.5198,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 36,
+      "rank": 38,
       "name": "UnitedHealth",
       "type": "health",
       "category": "commodity",
@@ -7000,32 +7002,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 30.96,
-      "sharpe": 0.1,
-      "price": 355.13,
+      "vol": 30.26,
+      "sharpe": 0.156,
+      "price": 356.93,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 37,
-      "name": "Salesforce",
-      "type": "tech",
-      "category": "commodity",
-      "score": 46,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 50.7,
-      "sharpe": -0.444,
-      "price": 193.56,
-      "summary": "Sin señal: sin ruptura (precio 193.56 bajo trigger 234.62)",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 38,
+      "rank": 39,
       "name": "Oracle",
       "type": "tech",
       "category": "commodity",
@@ -7034,15 +7019,15 @@
       "prob": 50,
       "prob_interval": 15,
       "kelly": null,
-      "vol": 64.31,
-      "sharpe": -1.047,
-      "price": 110.44,
+      "vol": 63.74,
+      "sharpe": -1.096,
+      "price": 106.6751,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Uber",
       "type": "tech",
       "category": "commodity",
@@ -7052,25 +7037,8 @@
       "prob_interval": 15,
       "kelly": null,
       "vol": 35.66,
-      "sharpe": -0.924,
-      "price": 65.84,
-      "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
-      "conviction": "baja",
-      "audit_passed": true
-    },
-    {
-      "rank": 40,
-      "name": "Broadcom",
-      "type": "tech",
-      "category": "commodity",
-      "score": 43,
-      "signal": "ESPERAR",
-      "prob": 50,
-      "prob_interval": 15,
-      "kelly": null,
-      "vol": 55.56,
-      "sharpe": -0.508,
-      "price": 324.3,
+      "sharpe": -0.899,
+      "price": 66.44,
       "summary": "Sin señal: sin tendencia de fondo (cierre bajo SMA200) o datos insuficientes",
       "conviction": "baja",
       "audit_passed": true
@@ -7105,16 +7073,16 @@
       "type": "HIGH_DRAWDOWN",
       "module": "trading",
       "asset": "Broadcom",
-      "value": 39.46,
-      "message": "Broadcom: drawdown 6M=39.46%",
+      "value": 31.85,
+      "message": "Broadcom: drawdown 6M=31.85%",
       "severity": "medium"
     },
     {
       "type": "HIGH_DRAWDOWN",
       "module": "trading",
       "asset": "Qualcomm",
-      "value": 40.96,
-      "message": "Qualcomm: drawdown 6M=40.96%",
+      "value": 39.15,
+      "message": "Qualcomm: drawdown 6M=39.15%",
       "severity": "medium"
     },
     {
@@ -7129,8 +7097,8 @@
       "type": "RSI_OVERSOLD",
       "module": "trading",
       "asset": "Microsoft",
-      "value": 20.0,
-      "message": "Microsoft: RSI=20.0 sobreventa extrema",
+      "value": 22.26,
+      "message": "Microsoft: RSI=22.26 sobreventa extrema",
       "severity": "high"
     },
     {
@@ -7161,8 +7129,8 @@
       "type": "HIGH_DRAWDOWN",
       "module": "trading",
       "asset": "Netflix",
-      "value": 31.92,
-      "message": "Netflix: drawdown 6M=31.92%",
+      "value": 31.43,
+      "message": "Netflix: drawdown 6M=31.43%",
       "severity": "medium"
     },
     {
@@ -7233,8 +7201,8 @@
       "type": "HIGH_DRAWDOWN",
       "module": "trading",
       "asset": "Oracle",
-      "value": 58.63,
-      "message": "Oracle: drawdown 6M=58.63%",
+      "value": 57.18,
+      "message": "Oracle: drawdown 6M=57.18%",
       "severity": "medium"
     }
   ],
@@ -7243,7 +7211,7 @@
       "module": "trading",
       "asset": "NVIDIA",
       "ticker": "NVDA",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7303,7 +7271,7 @@
       "module": "trading",
       "asset": "AMD",
       "ticker": "AMD",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7329,7 +7297,7 @@
           },
           {
             "check": "scores_consistentes",
-            "ok": false
+            "ok": true
           },
           {
             "check": "precio_valido",
@@ -7340,16 +7308,14 @@
             "ok": true
           }
         ],
-        "warnings": [
-          "AMD: divergencia tech/fund (28 vs 58)"
-        ],
-        "score": 88
+        "warnings": [],
+        "score": 100
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 28,
+        "tech": 47,
         "fund": 58,
-        "composite": 46
+        "composite": 54
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -7365,7 +7331,67 @@
       "module": "trading",
       "asset": "Micron",
       "ticker": "MU",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
+      "audit": {
+        "passed": true,
+        "checks": [
+          {
+            "check": "datos_frescos",
+            "ok": true
+          },
+          {
+            "check": "historial_200d",
+            "ok": true
+          },
+          {
+            "check": "rsi_calculado",
+            "ok": true
+          },
+          {
+            "check": "atr_calculado",
+            "ok": true
+          },
+          {
+            "check": "volatilidad_operable",
+            "ok": true
+          },
+          {
+            "check": "scores_consistentes",
+            "ok": true
+          },
+          {
+            "check": "precio_valido",
+            "ok": true
+          },
+          {
+            "check": "niveles_calculados",
+            "ok": true
+          }
+        ],
+        "warnings": [],
+        "score": 100
+      },
+      "claude_calls": 0,
+      "scores": {
+        "tech": 48,
+        "fund": 58,
+        "composite": 54
+      },
+      "signal": "ESPERAR",
+      "audit_passed": true,
+      "autodidacta": {
+        "wr": null,
+        "consecutive_losses": 0,
+        "effective_threshold": 65,
+        "silenced": false
+      },
+      "status": "complete"
+    },
+    {
+      "module": "trading",
+      "asset": "Broadcom",
+      "ticker": "AVGO",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7423,71 +7449,9 @@
     },
     {
       "module": "trading",
-      "asset": "Broadcom",
-      "ticker": "AVGO",
-      "timestamp": "01/12/2026 13:37 UTC",
-      "audit": {
-        "passed": true,
-        "checks": [
-          {
-            "check": "datos_frescos",
-            "ok": true
-          },
-          {
-            "check": "historial_200d",
-            "ok": true
-          },
-          {
-            "check": "rsi_calculado",
-            "ok": true
-          },
-          {
-            "check": "atr_calculado",
-            "ok": true
-          },
-          {
-            "check": "volatilidad_operable",
-            "ok": true
-          },
-          {
-            "check": "scores_consistentes",
-            "ok": false
-          },
-          {
-            "check": "precio_valido",
-            "ok": true
-          },
-          {
-            "check": "niveles_calculados",
-            "ok": true
-          }
-        ],
-        "warnings": [
-          "Broadcom: divergencia tech/fund (20 vs 58)"
-        ],
-        "score": 88
-      },
-      "claude_calls": 0,
-      "scores": {
-        "tech": 20,
-        "fund": 58,
-        "composite": 43
-      },
-      "signal": "ESPERAR",
-      "audit_passed": true,
-      "autodidacta": {
-        "wr": null,
-        "consecutive_losses": 0,
-        "effective_threshold": 65,
-        "silenced": false
-      },
-      "status": "complete"
-    },
-    {
-      "module": "trading",
       "asset": "Qualcomm",
       "ticker": "QCOM",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7529,9 +7493,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 45,
+        "tech": 53,
         "fund": 58,
-        "composite": 53
+        "composite": 56
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -7547,7 +7511,7 @@
       "module": "trading",
       "asset": "Intel",
       "ticker": "INTC",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7607,7 +7571,7 @@
       "module": "trading",
       "asset": "Microsoft",
       "ticker": "MSFT",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7649,9 +7613,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 62,
+        "tech": 57,
         "fund": 58,
-        "composite": 60
+        "composite": 58
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -7667,7 +7631,7 @@
       "module": "trading",
       "asset": "Apple",
       "ticker": "AAPL",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7709,9 +7673,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 80,
+        "tech": 68,
         "fund": 58,
-        "composite": 67
+        "composite": 62
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -7727,7 +7691,7 @@
       "module": "trading",
       "asset": "Alphabet",
       "ticker": "GOOGL",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7769,9 +7733,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 32,
+        "tech": 40,
         "fund": 58,
-        "composite": 48
+        "composite": 51
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -7787,7 +7751,7 @@
       "module": "trading",
       "asset": "Meta",
       "ticker": "META",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7829,67 +7793,7 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 64,
-        "fund": 58,
-        "composite": 60
-      },
-      "signal": "ESPERAR",
-      "audit_passed": true,
-      "autodidacta": {
-        "wr": null,
-        "consecutive_losses": 0,
-        "effective_threshold": 65,
-        "silenced": false
-      },
-      "status": "complete"
-    },
-    {
-      "module": "trading",
-      "asset": "Amazon",
-      "ticker": "AMZN",
-      "timestamp": "01/12/2026 13:37 UTC",
-      "audit": {
-        "passed": true,
-        "checks": [
-          {
-            "check": "datos_frescos",
-            "ok": true
-          },
-          {
-            "check": "historial_200d",
-            "ok": true
-          },
-          {
-            "check": "rsi_calculado",
-            "ok": true
-          },
-          {
-            "check": "atr_calculado",
-            "ok": true
-          },
-          {
-            "check": "volatilidad_operable",
-            "ok": true
-          },
-          {
-            "check": "scores_consistentes",
-            "ok": true
-          },
-          {
-            "check": "precio_valido",
-            "ok": true
-          },
-          {
-            "check": "niveles_calculados",
-            "ok": true
-          }
-        ],
-        "warnings": [],
-        "score": 100
-      },
-      "claude_calls": 0,
-      "scores": {
-        "tech": 55,
+        "tech": 56,
         "fund": 58,
         "composite": 57
       },
@@ -7905,9 +7809,69 @@
     },
     {
       "module": "trading",
+      "asset": "Amazon",
+      "ticker": "AMZN",
+      "timestamp": "02/12/2026 14:45 UTC",
+      "audit": {
+        "passed": true,
+        "checks": [
+          {
+            "check": "datos_frescos",
+            "ok": true
+          },
+          {
+            "check": "historial_200d",
+            "ok": true
+          },
+          {
+            "check": "rsi_calculado",
+            "ok": true
+          },
+          {
+            "check": "atr_calculado",
+            "ok": true
+          },
+          {
+            "check": "volatilidad_operable",
+            "ok": true
+          },
+          {
+            "check": "scores_consistentes",
+            "ok": true
+          },
+          {
+            "check": "precio_valido",
+            "ok": true
+          },
+          {
+            "check": "niveles_calculados",
+            "ok": true
+          }
+        ],
+        "warnings": [],
+        "score": 100
+      },
+      "claude_calls": 0,
+      "scores": {
+        "tech": 75,
+        "fund": 58,
+        "composite": 65
+      },
+      "signal": "ESPERAR",
+      "audit_passed": true,
+      "autodidacta": {
+        "wr": null,
+        "consecutive_losses": 0,
+        "effective_threshold": 65,
+        "silenced": false
+      },
+      "status": "complete"
+    },
+    {
+      "module": "trading",
       "asset": "Tesla",
       "ticker": "TSLA",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -7967,7 +7931,7 @@
       "module": "trading",
       "asset": "Netflix",
       "ticker": "NFLX",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8027,7 +7991,7 @@
       "module": "trading",
       "asset": "Disney",
       "ticker": "DIS",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8073,7 +8037,7 @@
         "fund": 58,
         "composite": 62
       },
-      "signal": "COMPRAR",
+      "signal": "ESPERAR",
       "audit_passed": true,
       "autodidacta": {
         "wr": null,
@@ -8087,7 +8051,7 @@
       "module": "trading",
       "asset": "Nike",
       "ticker": "NKE",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8129,9 +8093,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 49,
+        "tech": 44,
         "fund": 58,
-        "composite": 54
+        "composite": 52
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8147,7 +8111,7 @@
       "module": "trading",
       "asset": "Starbucks",
       "ticker": "SBUX",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8207,7 +8171,7 @@
       "module": "trading",
       "asset": "McDonalds",
       "ticker": "MCD",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8267,7 +8231,7 @@
       "module": "trading",
       "asset": "CocaCola",
       "ticker": "KO",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8309,9 +8273,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 60,
+        "tech": 76,
         "fund": 58,
-        "composite": 59
+        "composite": 65
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8327,7 +8291,7 @@
       "module": "trading",
       "asset": "PepsiCo",
       "ticker": "PEP",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8387,7 +8351,7 @@
       "module": "trading",
       "asset": "Walmart",
       "ticker": "WMT",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8447,7 +8411,7 @@
       "module": "trading",
       "asset": "JPMorgan",
       "ticker": "JPM",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8473,7 +8437,7 @@
           },
           {
             "check": "scores_consistentes",
-            "ok": false
+            "ok": true
           },
           {
             "check": "precio_valido",
@@ -8484,16 +8448,14 @@
             "ok": true
           }
         ],
-        "warnings": [
-          "JPMorgan: divergencia tech/fund (28 vs 58)"
-        ],
-        "score": 88
+        "warnings": [],
+        "score": 100
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 28,
+        "tech": 42,
         "fund": 58,
-        "composite": 46
+        "composite": 52
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8509,7 +8471,7 @@
       "module": "trading",
       "asset": "BofA",
       "ticker": "BAC",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8569,7 +8531,7 @@
       "module": "trading",
       "asset": "Goldman",
       "ticker": "GS",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8631,7 +8593,7 @@
       "module": "trading",
       "asset": "Visa",
       "ticker": "V",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8673,9 +8635,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 60,
+        "tech": 80,
         "fund": 58,
-        "composite": 59
+        "composite": 67
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8691,7 +8653,7 @@
       "module": "trading",
       "asset": "Mastercard",
       "ticker": "MA",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8733,9 +8695,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 60,
+        "tech": 67,
         "fund": 58,
-        "composite": 59
+        "composite": 62
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8751,7 +8713,67 @@
       "module": "trading",
       "asset": "Boeing",
       "ticker": "BA",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
+      "audit": {
+        "passed": true,
+        "checks": [
+          {
+            "check": "datos_frescos",
+            "ok": true
+          },
+          {
+            "check": "historial_200d",
+            "ok": true
+          },
+          {
+            "check": "rsi_calculado",
+            "ok": true
+          },
+          {
+            "check": "atr_calculado",
+            "ok": true
+          },
+          {
+            "check": "volatilidad_operable",
+            "ok": true
+          },
+          {
+            "check": "scores_consistentes",
+            "ok": true
+          },
+          {
+            "check": "precio_valido",
+            "ok": true
+          },
+          {
+            "check": "niveles_calculados",
+            "ok": true
+          }
+        ],
+        "warnings": [],
+        "score": 100
+      },
+      "claude_calls": 0,
+      "scores": {
+        "tech": 32,
+        "fund": 58,
+        "composite": 48
+      },
+      "signal": "ESPERAR",
+      "audit_passed": true,
+      "autodidacta": {
+        "wr": null,
+        "consecutive_losses": 0,
+        "effective_threshold": 65,
+        "silenced": false
+      },
+      "status": "complete"
+    },
+    {
+      "module": "trading",
+      "asset": "Caterpillar",
+      "ticker": "CAT",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8809,69 +8831,9 @@
     },
     {
       "module": "trading",
-      "asset": "Caterpillar",
-      "ticker": "CAT",
-      "timestamp": "01/12/2026 13:37 UTC",
-      "audit": {
-        "passed": true,
-        "checks": [
-          {
-            "check": "datos_frescos",
-            "ok": true
-          },
-          {
-            "check": "historial_200d",
-            "ok": true
-          },
-          {
-            "check": "rsi_calculado",
-            "ok": true
-          },
-          {
-            "check": "atr_calculado",
-            "ok": true
-          },
-          {
-            "check": "volatilidad_operable",
-            "ok": true
-          },
-          {
-            "check": "scores_consistentes",
-            "ok": true
-          },
-          {
-            "check": "precio_valido",
-            "ok": true
-          },
-          {
-            "check": "niveles_calculados",
-            "ok": true
-          }
-        ],
-        "warnings": [],
-        "score": 100
-      },
-      "claude_calls": 0,
-      "scores": {
-        "tech": 48,
-        "fund": 58,
-        "composite": 54
-      },
-      "signal": "ESPERAR",
-      "audit_passed": true,
-      "autodidacta": {
-        "wr": null,
-        "consecutive_losses": 0,
-        "effective_threshold": 65,
-        "silenced": false
-      },
-      "status": "complete"
-    },
-    {
-      "module": "trading",
       "asset": "GE",
       "ticker": "GE",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8913,9 +8875,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 55,
+        "tech": 67,
         "fund": 58,
-        "composite": 57
+        "composite": 62
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8931,7 +8893,7 @@
       "module": "trading",
       "asset": "Exxon",
       "ticker": "XOM",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -8973,9 +8935,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 47,
+        "tech": 67,
         "fund": 58,
-        "composite": 54
+        "composite": 62
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -8991,7 +8953,7 @@
       "module": "trading",
       "asset": "Chevron",
       "ticker": "CVX",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9033,9 +8995,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 39,
+        "tech": 59,
         "fund": 58,
-        "composite": 50
+        "composite": 58
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -9051,7 +9013,7 @@
       "module": "trading",
       "asset": "J&J",
       "ticker": "JNJ",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9111,7 +9073,7 @@
       "module": "trading",
       "asset": "Pfizer",
       "ticker": "PFE",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9153,9 +9115,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 63,
+        "tech": 67,
         "fund": 58,
-        "composite": 60
+        "composite": 62
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -9171,7 +9133,7 @@
       "module": "trading",
       "asset": "EliLilly",
       "ticker": "LLY",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9231,7 +9193,7 @@
       "module": "trading",
       "asset": "UnitedHealth",
       "ticker": "UNH",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9293,69 +9255,7 @@
       "module": "trading",
       "asset": "Moderna",
       "ticker": "MRNA",
-      "timestamp": "01/12/2026 13:37 UTC",
-      "audit": {
-        "passed": true,
-        "checks": [
-          {
-            "check": "datos_frescos",
-            "ok": true
-          },
-          {
-            "check": "historial_200d",
-            "ok": true
-          },
-          {
-            "check": "rsi_calculado",
-            "ok": true
-          },
-          {
-            "check": "atr_calculado",
-            "ok": true
-          },
-          {
-            "check": "volatilidad_operable",
-            "ok": true
-          },
-          {
-            "check": "scores_consistentes",
-            "ok": false
-          },
-          {
-            "check": "precio_valido",
-            "ok": true
-          },
-          {
-            "check": "niveles_calculados",
-            "ok": true
-          }
-        ],
-        "warnings": [
-          "Moderna: divergencia tech/fund (88 vs 58)"
-        ],
-        "score": 88
-      },
-      "claude_calls": 0,
-      "scores": {
-        "tech": 88,
-        "fund": 58,
-        "composite": 70
-      },
-      "signal": "ESPERAR",
-      "audit_passed": true,
-      "autodidacta": {
-        "wr": null,
-        "consecutive_losses": 0,
-        "effective_threshold": 65,
-        "silenced": false
-      },
-      "status": "complete"
-    },
-    {
-      "module": "trading",
-      "asset": "PayPal",
-      "ticker": "PYPL",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9397,9 +9297,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 60,
+        "tech": 80,
         "fund": 58,
-        "composite": 59
+        "composite": 67
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -9413,9 +9313,9 @@
     },
     {
       "module": "trading",
-      "asset": "Salesforce",
-      "ticker": "CRM",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "asset": "PayPal",
+      "ticker": "PYPL",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9441,7 +9341,7 @@
           },
           {
             "check": "scores_consistentes",
-            "ok": false
+            "ok": true
           },
           {
             "check": "precio_valido",
@@ -9452,16 +9352,74 @@
             "ok": true
           }
         ],
-        "warnings": [
-          "Salesforce: divergencia tech/fund (28 vs 58)"
-        ],
-        "score": 88
+        "warnings": [],
+        "score": 100
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 28,
+        "tech": 80,
         "fund": 58,
-        "composite": 46
+        "composite": 67
+      },
+      "signal": "ESPERAR",
+      "audit_passed": true,
+      "autodidacta": {
+        "wr": null,
+        "consecutive_losses": 0,
+        "effective_threshold": 65,
+        "silenced": false
+      },
+      "status": "complete"
+    },
+    {
+      "module": "trading",
+      "asset": "Salesforce",
+      "ticker": "CRM",
+      "timestamp": "02/12/2026 14:45 UTC",
+      "audit": {
+        "passed": true,
+        "checks": [
+          {
+            "check": "datos_frescos",
+            "ok": true
+          },
+          {
+            "check": "historial_200d",
+            "ok": true
+          },
+          {
+            "check": "rsi_calculado",
+            "ok": true
+          },
+          {
+            "check": "atr_calculado",
+            "ok": true
+          },
+          {
+            "check": "volatilidad_operable",
+            "ok": true
+          },
+          {
+            "check": "scores_consistentes",
+            "ok": true
+          },
+          {
+            "check": "precio_valido",
+            "ok": true
+          },
+          {
+            "check": "niveles_calculados",
+            "ok": true
+          }
+        ],
+        "warnings": [],
+        "score": 100
+      },
+      "claude_calls": 0,
+      "scores": {
+        "tech": 48,
+        "fund": 58,
+        "composite": 54
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -9477,7 +9435,7 @@
       "module": "trading",
       "asset": "Oracle",
       "ticker": "ORCL",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9539,7 +9497,7 @@
       "module": "trading",
       "asset": "Uber",
       "ticker": "UBER",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9601,7 +9559,7 @@
       "module": "trading",
       "asset": "Airbnb",
       "ticker": "ABNB",
-      "timestamp": "01/12/2026 13:37 UTC",
+      "timestamp": "02/12/2026 14:45 UTC",
       "audit": {
         "passed": true,
         "checks": [
@@ -9643,9 +9601,9 @@
       },
       "claude_calls": 0,
       "scores": {
-        "tech": 63,
+        "tech": 75,
         "fund": 58,
-        "composite": 60
+        "composite": 65
       },
       "signal": "ESPERAR",
       "audit_passed": true,
@@ -9667,7 +9625,7 @@
   },
   "fred_health": {
     "status": "OK",
-    "last_attempt": "01/12/2026 13:37 UTC",
+    "last_attempt": "02/12/2026 14:45 UTC",
     "missing_series": [],
     "note": ""
   },
@@ -9679,7 +9637,7 @@
   "shadow_health": {
     "status": "OK",
     "error": null,
-    "last_attempt": "01/12/2026 13:37 UTC"
+    "last_attempt": "02/12/2026 14:45 UTC"
   },
   "paper_trading": {
     "trades": [
@@ -11337,7 +11295,7 @@
       "avg_loss_pct": -3.48,
       "expectancy_pct": -0.94,
       "new_this_run": 0,
-      "last_updated": "01/12/2026 13:37 UTC",
+      "last_updated": "02/12/2026 14:45 UTC",
       "strategy_breakdown": {
         "trend_joined_long_v2": 18,
         "legacy_momentum_pullback": 37,
@@ -11543,11 +11501,11 @@
             "closed": "18/11/2026"
           }
         ],
-        "equity": 100743.38,
+        "equity": 101164.83,
         "rules": "long si close>SMA200 y ret126d>0; peso 1/vol20; coste 0.20% rt",
         "capital": 100000.0,
         "cash": 47561.83774399245,
-        "return_pct": 0.74,
+        "return_pct": 1.16,
         "n_open": 2,
         "n_closed": 12
       },
@@ -11555,14 +11513,14 @@
         "spy": {
           "start_price": 745.219970703125,
           "start_date": "20/07/2026",
-          "last_price": 732.9199829101562,
-          "return_pct": -1.65
+          "last_price": 738.7100219726562,
+          "return_pct": -0.87
         },
         "iwda": {
           "start_price": 125.26000213623047,
           "start_date": "20/07/2026",
-          "last_price": 129.10000610351562,
-          "return_pct": 3.07
+          "last_price": 130.2899932861328,
+          "return_pct": 4.02
         }
       },
       "vol_managed_tjl": {
@@ -11679,7 +11637,7 @@
         ],
         "cum_pnl_pct": -49.3,
         "current_factor": 0.48,
-        "current_spy_vol": 31.2
+        "current_spy_vol": 31.3
       }
     }
   },
