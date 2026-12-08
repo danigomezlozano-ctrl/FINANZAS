@@ -70,13 +70,15 @@ def components(a: dict) -> dict:
 def score(a: dict, cfg: dict) -> dict:
     w = cfg["scoring"]["weights"]
     comp = components(a)
-    avail = {k: v for k, v in comp.items() if v is not None and k in w}
-    if comp.get("rentabilidad_neta") is None:
-        partial = sum(w[k] * v for k, v in avail.items()) / sum(w[k] for k in avail) if avail else None
+    avail = {k: v for k, v in comp.items() if v is not None and w.get(k, 0) > 0}
+    wsum = sum(w[k] for k in avail)
+    if comp.get("rentabilidad_neta") is None or not wsum:
+        partial = sum(w[k] * v for k, v in avail.items()) / wsum if wsum else None
         return {"total": None, "status": "no calculable", "partial_without_yield": partial, "components": comp,
                 "note": "Sin rentabilidad estimable (faltan alquiler, precio o superficie). El inmueble sigue visible."}
-    total = sum(w[k] * v for k, v in avail.items()) / sum(w[k] for k in avail)
-    status = "completa" if len(avail) == len(w) else (
+    total = sum(w[k] * v for k, v in avail.items()) / wsum
+    active = [k for k in w if w[k] > 0]
+    status = "completa" if len(avail) == len(active) else (
         "provisional" if len(avail) >= cfg["scoring"]["min_components_for_final"] else "provisional (datos escasos)")
-    missing = [k for k in w if k not in avail]
+    missing = [k for k in active if k not in avail]
     return {"total": round(total, 1), "status": status, "components": comp, "missing": missing}

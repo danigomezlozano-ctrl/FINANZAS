@@ -173,7 +173,7 @@ def analyze(group: list[Listing], ctx: dict) -> dict:
         model_notes.append("Participación indivisa: no se calcula rentabilidad de alquiler (no hay uso exclusivo).")
     elif not acq_price or not central_rent:
         if not acq_price:
-            model_notes.append("Precio de adquisición desconocido")
+            model_notes.append("Precio de adquisición desconocido" + (f": {auc['price_basis']}" if auc else ""))
         if not central_rent:
             model_notes.append("Alquiler no estimable")
     else:

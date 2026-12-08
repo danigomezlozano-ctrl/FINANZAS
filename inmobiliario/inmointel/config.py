@@ -42,7 +42,8 @@ def _load_dotenv() -> None:
 def load_config(overrides: dict | None = None, path: str | Path | None = None) -> dict[str, Any]:
     _load_dotenv()
     cfg = yaml.safe_load((CONFIG_DIR / "default.yaml").read_text(encoding="utf-8"))
-    local = Path(path) if path else CONFIG_DIR / "local.yaml"
+    env_path = os.environ.get("INMOINTEL_CONFIG")
+    local = Path(path) if path else (Path(env_path) if env_path else CONFIG_DIR / "local.yaml")
     if local.exists():
         cfg = _deep_merge(cfg, yaml.safe_load(local.read_text(encoding="utf-8")) or {})
     if overrides:

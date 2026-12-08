@@ -81,6 +81,12 @@ class Geo:
         key = norm(name)
         if key in self.municipalities:
             return self.municipalities[key]
+        if self.db is not None:
+            c = self.db.cache_get(f"muni:{key}")
+            if c:
+                m = Municipality(c["name"], c.get("province", ""), None, c["lat"], c["lon"])
+                self.municipalities[key] = m
+                return m
         # variantes: "Olías del Rey" vs "Olias", artículos al final ("Puebla, La")
         for k, m in self.municipalities.items():
             if key == k.split(",")[0] or key.replace(" de toledo", "") == k.replace(" de toledo", ""):
@@ -104,6 +110,24 @@ class Geo:
     def canonical_name(self, name: str | None) -> str:
         m = self.find(name)
         return m.name if m else (name or "").strip().title()
+
+    def ensure(self, name: str, province: str = "") -> Municipality | None:
+        """Municipio fuera del catálogo: se geocodifica una vez (Nominatim) y
+        se guarda en caché local, sin modificar el catálogo base."""
+        if not name or self.find(name):
+            return self.find(name)
+        if self.db is not None and self.db.cache_get(f"muni_fail:{norm(name)}"):
+            return None
+        res = self.geocode(f"{name}, {province + ', ' if province else ''}España")
+        if not res:
+            if self.db is not None:
+                self.db.cache_set(f"muni_fail:{norm(name)}", True)
+            return None
+        m = Municipality(name, province, None, res[0], res[1])
+        self.municipalities[norm(name)] = m
+        if self.db is not None:
+            self.db.cache_set(f"muni:{norm(name)}", {"name": name, "province": province, "lat": m.lat, "lon": m.lon})
+        return m
 
     def add_municipality(self, name: str, province: str = "Toledo", persist: bool = True) -> Municipality | None:
         """Geocodifica un municipio nuevo y lo añade al catálogo."""

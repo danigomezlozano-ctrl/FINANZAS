@@ -115,4 +115,6 @@ class IdealistaAPISource(Source):
             else:
                 res.message += f" {operation}: limitado a {self.max_pages} páginas por cuota;"
         res.status = "ok" if not res.errors else ("parcial" if res.listings else "error")
+        # Solo una consulta completa permite detectar retiradas de anuncios
+        self.full_snapshot = res.status == "ok" and "limitado" not in res.message
         return res
