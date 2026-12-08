@@ -1,0 +1,26 @@
+name: InmoIntel — pruebas
+
+on:
+  push:
+    paths: ["inmobiliario/**", ".github/workflows/inmobiliario-tests.yml"]
+  pull_request:
+    paths: ["inmobiliario/**", ".github/workflows/inmobiliario-tests.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: inmobiliario
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
