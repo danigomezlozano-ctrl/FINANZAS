@@ -1,0 +1,230 @@
+# =============================================================================
+# InmoIntel — configuración por defecto
+# Copie este archivo a config/local.yaml para personalizarlo: local.yaml se
+# superpone a este y no se sube al repositorio.
+# Todos los valores marcados como "supuesto" son hipótesis editables, NO datos
+# de mercado. El programa los etiqueta como tales en cada resultado.
+# =============================================================================
+
+general:
+  database: data/inmointel.sqlite
+  import_dir: data/import
+  export_dir: data/export
+  backup_dir: data/backups
+  backups_to_keep: 14
+  log_file: data/inmointel.log
+  log_level: INFO
+  # Frecuencia de actualización del comando `update --loop` (horas)
+  update_every_hours: 12
+  user_agent: "InmoIntel/1.0 (uso personal; analisis inmobiliario)"
+
+# -----------------------------------------------------------------------------
+# Ámbito geográfico predeterminado
+# -----------------------------------------------------------------------------
+geo:
+  default_center: Toledo            # municipio que actúa de centro
+  default_radius_km: 35
+  # Catálogo de municipios (códigos INE y coordenadas obtenidos de INE y
+  # OpenStreetMap/Nominatim el 2026-12-08). Ampliable con `inmointel geo add`.
+  municipalities_file: config/municipios_base.json
+  # Servicio de rutas para tiempos de viaje. El servidor público de OSRM es de
+  # demostración (uso limitado); para uso intensivo instale OSRM local.
+  osrm_url: https://router.project-osrm.org
+  nominatim_url: https://nominatim.openstreetmap.org
+  madrid_reference: {lat: 40.4168, lon: -3.7038}
+
+# -----------------------------------------------------------------------------
+# Fiscalidad de la adquisición (verificar vigencia antes de cada operación)
+# -----------------------------------------------------------------------------
+taxes:
+  # Tipos de ITP por comunidad autónoma (segunda mano). Clave = provincia.
+  itp_by_province:
+    Toledo:
+      rate: 0.09
+      region: Castilla-La Mancha
+      source: "Ley 8/2013 CLM (tipo general 9%); Ley 1/2026 CLM introduce tipos reducidos (3% jóvenes <36 vivienda habitual con hipoteca >50%, valor <=240.000 EUR; 6% primera vivienda habitual)"
+      checked: "2026-12-08"
+      reduced_rates_note: "Los tipos reducidos exigen vivienda habitual: normalmente NO aplican a inversión en alquiler."
+    Madrid:
+      rate: 0.06
+      region: Comunidad de Madrid
+      source: "Texto Refundido tributos cedidos Comunidad de Madrid (tipo general 6%)"
+      checked: "2026-12-08 (verificar)"
+  itp_default_rate: 0.09      # se usa si la provincia no está configurada (se marca como supuesto)
+  ajd_by_province:            # AJD en compras con IVA (obra nueva)
+    Toledo: 0.015
+    Madrid: 0.0075
+  ajd_default_rate: 0.015
+  iva_new_housing: 0.10
+  iva_commercial: 0.21        # locales, naves, garajes no anejos
+  # IRPF persona física (rendimientos del capital inmobiliario)
+  irpf_marginal_rate: 0.30    # supuesto: introduzca su tipo marginal real
+  irpf_rent_reduction: 0.50   # Ley 12/2023: 50% general contratos nuevos (60/70/90% en supuestos específicos)
+  irpf_building_amortization: 0.03   # 3% sobre valor de construcción
+  construction_value_share: 0.60     # supuesto si no se conoce el valor catastral desglosado
+  savings_tax_brackets:       # base del ahorro (ganancias patrimoniales) 2026
+    - [6000, 0.19]
+    - [50000, 0.21]
+    - [200000, 0.23]
+    - [300000, 0.27]
+    - [.inf, 0.30]
+  # Sociedad mercantil
+  corporate_tax_rate: 0.25    # tipo general IS; verifique si aplica tipo reducido de entidad de reducida dimensión/microempresa
+  corporate_amortization: 0.03
+  # Plusvalía municipal (IIVTNU) al vender: estimación simplificada
+  plusvalia_municipal_pct_of_gain: 0.03   # supuesto
+  taxes_source_note: "Parámetros fiscales revisados el 2026-12-08 con fuentes secundarias y portal tributario JCCM; confirme con asesor fiscal."
+
+# -----------------------------------------------------------------------------
+# Costes de compraventa (estimaciones orientativas; supuestos editables)
+# -----------------------------------------------------------------------------
+acquisition_costs:
+  notary_base: 600
+  notary_pct: 0.002
+  registry_base: 300
+  registry_pct: 0.001
+  gestoria: 350
+  appraisal: 350             # tasación (solo con financiación)
+  legal_due_diligence: 400   # nota simple, revisión jurídica básica
+  legal_due_diligence_special: 1500  # subastas, ocupados, proindivisos
+  mortgage_opening_fee_pct: 0.0
+  mortgage_other_costs: 300  # el banco asume AJD/notaría/registro hipoteca (Ley 5/2019)
+  furniture_per_room: 1200   # amueblado básico, solo si la estrategia lo requiere
+  contingency_pct: 0.03      # fondo de contingencias sobre precio
+  months_before_rent: 2      # meses entre compra y primer alquiler (sin reforma)
+
+# -----------------------------------------------------------------------------
+# Gastos recurrentes (supuestos editables cuando no hay dato del anuncio)
+# -----------------------------------------------------------------------------
+operating_costs:
+  ibi_pct_of_price: 0.0035          # supuesto si se desconoce el IBI real
+  community_monthly:                # supuesto por tipología si el anuncio no lo indica
+    piso: 50
+    casa: 0
+    chalet: 0
+    local: 30
+    garaje: 10
+    otros: 30
+  insurance_annual: 250
+  maintenance_pct_rent: 0.05
+  management_pct_rent: 0.0          # 0 si gestiona usted mismo; p.ej. 0.07 con agencia
+  default_insurance_pct_rent: 0.04  # seguro de impago
+  vacancy_months_per_year: 0.75
+  extraordinary_pct_rent: 0.02      # derramas/extraordinarios
+  rent_growth: 0.02
+  cost_inflation: 0.02
+  appreciation: 0.015               # revalorización anual central (supuesto)
+  selling_costs_pct: 0.04
+
+# -----------------------------------------------------------------------------
+# Financiación por defecto (el usuario puede cambiarla en cada búsqueda)
+# -----------------------------------------------------------------------------
+financing:
+  ltv: 0.0            # 0 = compra al contado; 0.7 = 70% financiado
+  interest_rate: 0.03
+  term_years: 25
+  discount_rate: 0.06 # tasa para VAN (coste de oportunidad, supuesto)
+
+# -----------------------------------------------------------------------------
+# Reforma (rangos orientativos €/m² construido; verificar con presupuestos)
+# -----------------------------------------------------------------------------
+renovation:
+  levels:
+    ninguna: {eur_m2: 0, months: 0}
+    ligera: {eur_m2: 200, months: 1}      # pintura, suelos, pequeños arreglos
+    parcial: {eur_m2: 450, months: 2}     # cocina o baños + instalaciones parciales
+    integral: {eur_m2: 850, months: 5}    # instalaciones, distribución, carpinterías
+  overrun_scenarios: {optimista: 0.0, central: 0.15, pesimista: 0.35}
+  post_reform_value_uplift: {ligera: 0.03, parcial: 0.08, integral: 0.15}
+  source_note: "Rangos orientativos de partida (supuestos). Sustitúyalos por presupuestos locales."
+
+# -----------------------------------------------------------------------------
+# Inmuebles ocupados / sin posesión: escenarios (no hay plazo universal)
+# -----------------------------------------------------------------------------
+occupation:
+  scenarios:
+    acuerdo_voluntario: {months: 4, legal_cost: 1500, agreement_cost: 3000, weight_note: "acuerdo legal con ocupantes"}
+    via_judicial_central: {months: 14, legal_cost: 4000, agreement_cost: 0}
+    via_judicial_pesimista: {months: 30, legal_cost: 7000, agreement_cost: 0}
+  damage_reserve_eur_m2: 150     # reserva para daños al recuperar la posesión
+  note: "Plazos y costes ilustrativos editables. La recuperación de la posesión no está garantizada."
+  with_tenant_note: "Si existe arrendatario con contrato, la renta vigente y su duración condicionan la rentabilidad; solicite el contrato."
+
+# -----------------------------------------------------------------------------
+# Subastas
+# -----------------------------------------------------------------------------
+auctions:
+  extra_legal_costs: 2500        # abogado/procurador, revisión de cargas
+  unknown_charges_reserve_pct: 0.05
+  possession_months_if_unknown: 12
+
+# -----------------------------------------------------------------------------
+# Valoración y comparables
+# -----------------------------------------------------------------------------
+valuation:
+  comparables_radius_km: 6
+  min_comparables: 5
+  max_comparables: 30
+  surface_tolerance: 0.40
+  # Descuento de negociación anuncio -> precio de cierre (supuesto si no se han
+  # importado precios notariales/registrales de la zona)
+  asking_to_closing_discount: 0.05
+  condition_adjustment:     # ajuste del valor €/m² por estado
+    a_estrenar: 0.10
+    buen_estado: 0.0
+    a_reformar: -0.15
+    desconocido: 0.0
+  confidence_thresholds: {alta: 15, media: 8, baja: 3}
+
+rental:
+  room_rental_premium: 1.35  # supuesto: ingresos por habitaciones / alquiler completo
+  seasonal_premium: 1.15
+  tourist_note: "Alquiler turístico sujeto a registro autonómico (Decreto 9/2024 CLM y registro único estatal); verificar normativa municipal."
+  default_days_to_rent: 30   # supuesto si no hay historial de anuncios de alquiler
+
+# -----------------------------------------------------------------------------
+# Puntuación (los pesos son modificables; deben sumar 1)
+# -----------------------------------------------------------------------------
+scoring:
+  weights:
+    rentabilidad_neta: 0.25
+    descuento: 0.20
+    demanda_alquiler: 0.15
+    flujo_caja: 0.15
+    riesgo: 0.10
+    liquidez: 0.10
+    revalorizacion: 0.05
+  min_components_for_final: 4
+
+# -----------------------------------------------------------------------------
+# Simulación Monte Carlo (solo con datos suficientes)
+# -----------------------------------------------------------------------------
+montecarlo:
+  min_rent_comparables: 8
+  iterations: 3000
+  seed: 42
+
+# -----------------------------------------------------------------------------
+# Alertas
+# -----------------------------------------------------------------------------
+alerts:
+  enabled: false
+  channels: [telegram, email]
+  rules:
+    new_in_budget: true
+    price_drop_pct: 0.03
+    yield_increase_pp: 0.005
+    new_auction: true
+    high_score: 75
+
+# -----------------------------------------------------------------------------
+# Fuentes: activación
+# -----------------------------------------------------------------------------
+sources:
+  csv_import: {enabled: true}
+  saved_html: {enabled: true}
+  boe_saved_pages: {enabled: true}
+  boe_open_data: {enabled: true, days_back: 7}
+  idealista_api: {enabled: true}   # requiere IDEALISTA_API_KEY / IDEALISTA_API_SECRET
+  catastro: {enabled: true}
+  ine: {enabled: true}
