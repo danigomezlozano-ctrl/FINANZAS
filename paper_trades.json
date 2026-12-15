@@ -1654,7 +1654,7 @@
     "avg_loss_pct": -3.48,
     "expectancy_pct": -0.94,
     "new_this_run": 0,
-    "last_updated": "14/12/2026 11:56 UTC",
+    "last_updated": "15/12/2026 09:26 UTC",
     "strategy_breakdown": {
       "trend_joined_long_v2": 18,
       "legacy_momentum_pullback": 37,
@@ -1742,12 +1742,6 @@
           "units": 1397.9915,
           "weight_at_entry": 0.405,
           "date": "20/07/2026"
-        },
-        "XLE": {
-          "entry": 61.974998474121094,
-          "units": 184.4979,
-          "weight_at_entry": 1.0,
-          "date": "30/09/2026"
         }
       },
       "closed": [
@@ -1867,28 +1861,37 @@
           "pnl_pct": -1.01,
           "opened": "03/12/2026",
           "closed": "05/12/2026"
+        },
+        {
+          "etf": "XLE",
+          "entry": 61.974998474121094,
+          "exit": 58.279998779296875,
+          "units": 184.4979,
+          "pnl_pct": -6.16,
+          "opened": "30/09/2026",
+          "closed": "15/12/2026"
         }
       ],
-      "equity": 100122.97,
+      "equity": 100183.57,
       "rules": "long si close>SMA200 y ret126d>0; peso 1/vol20; coste 0.20% rt",
       "capital": 100000.0,
-      "cash": 47093.40089964363,
-      "return_pct": 0.12,
-      "n_open": 2,
-      "n_closed": 13
+      "cash": 57824.433211652904,
+      "return_pct": 0.18,
+      "n_open": 1,
+      "n_closed": 14
     },
     "benchmarks": {
       "spy": {
         "start_price": 745.219970703125,
         "start_date": "20/07/2026",
-        "last_price": 705.2899780273438,
-        "return_pct": -5.36
+        "last_price": 697.4299926757812,
+        "return_pct": -6.41
       },
       "iwda": {
         "start_price": 125.26000213623047,
         "start_date": "20/07/2026",
-        "last_price": 126.5999984741211,
-        "return_pct": 1.07
+        "last_price": 125.68000030517578,
+        "return_pct": 0.34
       }
     },
     "vol_managed_tjl": {
@@ -2004,8 +2007,8 @@
         }
       ],
       "cum_pnl_pct": -49.3,
-      "current_factor": 0.56,
-      "current_spy_vol": 27.0
+      "current_factor": 0.55,
+      "current_spy_vol": 27.2
     }
   }
 }
