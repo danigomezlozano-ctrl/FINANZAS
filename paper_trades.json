@@ -1654,7 +1654,7 @@
     "avg_loss_pct": -3.48,
     "expectancy_pct": -0.94,
     "new_this_run": 0,
-    "last_updated": "22/12/2026 22:40 UTC",
+    "last_updated": "23/12/2026 04:24 UTC",
     "strategy_breakdown": {
       "trend_joined_long_v2": 18,
       "legacy_momentum_pullback": 37,
@@ -1688,9 +1688,11 @@
     "protocol_hash": "de855be08c78",
     "rules_hash": "33542b259852",
     "last_blocked_signal_alert": {
-      "date": "22/12/2026",
+      "date": "23/12/2026",
       "assets": [
-        "Amazon"
+        "Broadcom",
+        "GE",
+        "Meta"
       ]
     },
     "rounds": {
@@ -1742,12 +1744,6 @@
           "units": 1397.9915,
           "weight_at_entry": 0.405,
           "date": "20/07/2026"
-        },
-        "XLE": {
-          "entry": 61.45000076293945,
-          "units": 922.1797,
-          "weight_at_entry": 1.0,
-          "date": "22/12/2026"
         }
       },
       "closed": [
@@ -1876,28 +1872,37 @@
           "pnl_pct": -6.16,
           "opened": "30/09/2026",
           "closed": "15/12/2026"
+        },
+        {
+          "etf": "XLE",
+          "entry": 61.45000076293945,
+          "exit": 60.54999923706055,
+          "units": 922.1797,
+          "pnl_pct": -1.66,
+          "opened": "22/12/2026",
+          "closed": "23/12/2026"
         }
       ],
-      "equity": 99316.82,
+      "equity": 98389.16,
       "rules": "long si close>SMA200 y ret126d>0; peso 1/vol20; coste 0.20% rt",
       "capital": 100000.0,
-      "cash": 1156.4886642330603,
-      "return_pct": -0.68,
-      "n_open": 2,
-      "n_closed": 14
+      "cash": 56882.79283540292,
+      "return_pct": -1.61,
+      "n_open": 1,
+      "n_closed": 15
     },
     "benchmarks": {
       "spy": {
         "start_price": 745.219970703125,
         "start_date": "20/07/2026",
-        "last_price": 728.7000122070312,
-        "return_pct": -2.22
+        "last_price": 731.47998046875,
+        "return_pct": -1.84
       },
       "iwda": {
         "start_price": 125.26000213623047,
         "start_date": "20/07/2026",
-        "last_price": 130.27000427246094,
-        "return_pct": 4.0
+        "last_price": 127.72000122070312,
+        "return_pct": 1.96
       }
     },
     "vol_managed_tjl": {
@@ -2013,8 +2018,8 @@
         }
       ],
       "cum_pnl_pct": -49.3,
-      "current_factor": 0.74,
-      "current_spy_vol": 20.3
+      "current_factor": 0.58,
+      "current_spy_vol": 25.8
     }
   }
 }
